@@ -1,0 +1,53 @@
+>
+    :r!tree /Applications/ -N -L 2 -I Contents
+<
+
+/Applications/
+├── Alacritty.app
+├── Android File Transfer.app
+├── AnyDesk.app
+├── AppCleaner.app
+├── BeagleIM.app
+├── Boop.app
+├── Charles.app
+├── Docker.app
+├── Firefox.app
+├── GPG Keychain.app
+├── GoLand.app
+├── Google Chrome.app
+├── HandBrake.app
+├── Hex Fiend.app
+├── Jira.app
+├── Kaleidoscope.app
+├── Keka.app
+├── MacPorts
+│   ├── JMeter.app
+│   ├── Python 3.8
+│   ├── Python 3.9
+│   └── pinentry-mac.app
+├── Mos.app
+├── Notion.app
+├── Numbers.app
+├── Pages.app
+├── Pixelmator Pro.app
+├── RDM.app
+├── RiseupVPN.app
+├── Safari.app
+├── Sketch.app
+├── Spotify.app
+├── Sublime Merge.app
+├── Table Tool.app
+├── TablePlus.app
+├── Telegram.app
+├── TextMate.app
+├── Tunnelblick.app
+├── Typora.app
+├── Utilities
+├── VK Messenger.app
+├── VLC.app
+├── VirtualBox.app
+├── Xcode.app
+├── Zotero.app
+└── qbittorrent.app
+
+47 directories, 0 files

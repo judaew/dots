@@ -1,0 +1,16 @@
+Apple --- https://developer.apple.com/fonts/
+
+    SF Pro
+    SF Compact
+    SF Mono
+    New York
+
+JetBrains --- https://www.jetbrains.com/lp/mono/
+
+    JetBrains Mono
+
+Canonical --- https://design.ubuntu.com/font/
+
+    Ubuntu
+    Ubuntu Condensed
+    Ubuntu Monospace

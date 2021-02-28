@@ -1,0 +1,52 @@
+This file contains packages I use on Darwin and install with Macports.
+Install them with the followin command:
+
+    for i in $(sed '1,13d' portlist-requested.txt); do
+        sudo port -N install $i||echo $i failed
+    done
+
+To recreate this list after adding packages, use the follow command:
+
+    portlist-create
+
+Packages:
+
+bash
+bash-completion
+chezmoi
+cmake
+curl
+direnv
+fd
+fzf
+gh
+git
+git-chglog
+git-lfs
+gnupg2
+go
+go2port
+highlight
+htop
+httpie
+jmeter
+jq
+libqalculate
+lnav
+mc
+ncdu
+neovim
+openjdk11
+pass
+pass-otp
+pass-update
+pkgconfig
+py39-neovim
+py39-tmuxp
+ranger
+stgit
+the_silver_searcher
+tig
+tmux
+watch
+wget
