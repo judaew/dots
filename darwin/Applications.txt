@@ -1,5 +1,5 @@
 >
-    :r!tree /Applications/ -N -L 2 -I Contents
+    :r!tree /Applications/ -NL 2 -I Contents
 <
 
 /Applications/
@@ -7,7 +7,6 @@
 ├── Android File Transfer.app
 ├── AnyDesk.app
 ├── AppCleaner.app
-├── BeagleIM.app
 ├── Boop.app
 ├── Charles.app
 ├── Docker.app
@@ -26,18 +25,15 @@
 │   ├── Python 3.9
 │   └── pinentry-mac.app
 ├── Mos.app
-├── Notion.app
 ├── Numbers.app
+├── Obsidian.app
 ├── Pages.app
 ├── Pixelmator Pro.app
 ├── RDM.app
 ├── RiseupVPN.app
 ├── Safari.app
 ├── Sketch.app
-├── Spotify.app
 ├── Sublime Merge.app
-├── Table Tool.app
-├── TablePlus.app
 ├── Telegram.app
 ├── TextMate.app
 ├── Tunnelblick.app
@@ -50,4 +46,3 @@
 ├── Zotero.app
 └── qbittorrent.app
 
-47 directories, 0 files
