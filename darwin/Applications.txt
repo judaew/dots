@@ -3,7 +3,6 @@
 <
 
 /Applications/
-├── Alacritty.app
 ├── Android File Transfer.app
 ├── AnyDesk.app
 ├── AppCleaner.app
@@ -20,9 +19,11 @@
 ├── Kaleidoscope.app
 ├── Keka.app
 ├── MacPorts
+│   ├── DBeaver.app
 │   ├── JMeter.app
-│   ├── Python 3.8
+│   ├── LiteIDE.app
 │   ├── Python 3.9
+│   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
 ├── Numbers.app
@@ -46,3 +47,4 @@
 ├── Zotero.app
 └── qbittorrent.app
 
+43 directories, 0 files
