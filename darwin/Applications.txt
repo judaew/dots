@@ -3,15 +3,14 @@
 <
 
 /Applications/
+├── Amphetamine.app
 ├── Android File Transfer.app
 ├── AnyDesk.app
 ├── AppCleaner.app
-├── Boop.app
 ├── Charles.app
 ├── Docker.app
 ├── Firefox.app
 ├── GPG Keychain.app
-├── GoLand.app
 ├── Google Chrome.app
 ├── HandBrake.app
 ├── Hex Fiend.app
@@ -20,14 +19,11 @@
 ├── Keka.app
 ├── MacPorts
 │   ├── DBeaver.app
-│   ├── JMeter.app
-│   ├── LiteIDE.app
 │   ├── Python 3.9
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
 ├── Numbers.app
-├── Obsidian.app
 ├── Pages.app
 ├── Pixelmator Pro.app
 ├── RDM.app
@@ -47,4 +43,4 @@
 ├── Zotero.app
 └── qbittorrent.app
 
-43 directories, 0 files
+39 directories, 0 files
