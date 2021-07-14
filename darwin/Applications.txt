@@ -4,7 +4,6 @@
 
 /Applications/
 ├── Amphetamine.app
-├── Android File Transfer.app
 ├── AnyDesk.app
 ├── AppCleaner.app
 ├── Charles.app
@@ -19,16 +18,19 @@
 ├── Keka.app
 ├── MacPorts
 │   ├── DBeaver.app
+│   ├── Python 3.8
 │   ├── Python 3.9
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
+├── Notion.app
 ├── Numbers.app
 ├── Pages.app
 ├── Pixelmator Pro.app
 ├── RDM.app
 ├── RiseupVPN.app
 ├── Safari.app
+├── Sequel Ace.app
 ├── Sketch.app
 ├── Sublime Merge.app
 ├── Telegram.app
@@ -43,4 +45,4 @@
 ├── Zotero.app
 └── qbittorrent.app
 
-39 directories, 0 files
+41 directories, 0 files

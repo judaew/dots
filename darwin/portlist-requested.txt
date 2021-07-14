@@ -13,12 +13,14 @@ Packages:
 
 bash
 bash-completion
+bfs
 cargo2port
 ccache
 chezmoi
 cmake
 curl
 dbeaver-community
+dialog
 direnv
 fd
 fzf
@@ -37,11 +39,13 @@ libedit
 libqalculate
 libwebsockets
 lnav
+mas
 mc
 miniserve
 ncdu
 neovim
 openjdk11
+paperkey
 pass
 pass-otp
 pass-update
@@ -54,7 +58,6 @@ ranger
 sqlmap
 stgit
 task
-taskwarrior-tui
 the_silver_searcher
 tig
 tmux
