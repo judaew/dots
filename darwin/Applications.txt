@@ -21,7 +21,8 @@
 │   ├── Python 3.8
 │   ├── Python 3.9
 │   ├── kitty.app
-│   └── pinentry-mac.app
+│   ├── pinentry-mac.app
+│   └── qalculate-qt.app
 ├── Mos.app
 ├── Notion.app
 ├── Numbers.app
@@ -30,7 +31,6 @@
 ├── RDM.app
 ├── RiseupVPN.app
 ├── Safari.app
-├── Sequel Ace.app
 ├── Sketch.app
 ├── Sublime Merge.app
 ├── Telegram.app
@@ -45,4 +45,4 @@
 ├── Zotero.app
 └── qbittorrent.app
 
-41 directories, 0 files
+42 directories, 0 files

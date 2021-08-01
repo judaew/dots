@@ -17,6 +17,7 @@ bfs
 cargo2port
 ccache
 chezmoi
+clamav
 cmake
 curl
 dbeaver-community
@@ -54,6 +55,7 @@ py-awscli
 py-neovim
 py-pygments
 py-tmuxp
+qalculate-qt
 ranger
 sqlmap
 stgit
