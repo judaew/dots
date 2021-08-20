@@ -3,6 +3,7 @@ Apple --- https://developer.apple.com/fonts/
     SF Pro
     SF Compact
     SF Mono
+    SF Arabic beta
     New York
 
 JetBrains --- https://www.jetbrains.com/lp/mono/

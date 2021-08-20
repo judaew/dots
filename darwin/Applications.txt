@@ -7,29 +7,30 @@
 ├── AnyDesk.app
 ├── AppCleaner.app
 ├── Charles.app
-├── Docker.app
 ├── Firefox.app
 ├── GPG Keychain.app
 ├── Google Chrome.app
 ├── HandBrake.app
-├── Hex Fiend.app
+├── IDA Freeware 7.6
+│   ├── dbgsrv
+│   ├── ida64.app
+│   ├── idabin -> ida64.app/Contents/MacOS/
+│   └── uninstall.app
 ├── Jira.app
 ├── Kaleidoscope.app
 ├── Keka.app
 ├── MacPorts
-│   ├── DBeaver.app
 │   ├── Python 3.8
 │   ├── Python 3.9
 │   ├── kitty.app
-│   ├── pinentry-mac.app
-│   └── qalculate-qt.app
+│   └── pinentry-mac.app
 ├── Mos.app
-├── Notion.app
 ├── Numbers.app
 ├── Pages.app
 ├── Pixelmator Pro.app
 ├── RDM.app
 ├── RiseupVPN.app
+├── SF Symbols.app
 ├── Safari.app
 ├── Sketch.app
 ├── Sublime Merge.app
@@ -40,9 +41,10 @@
 ├── Utilities
 ├── VK Messenger.app
 ├── VLC.app
-├── VirtualBox.app
 ├── Xcode.app
+├── Zettlr.app
 ├── Zotero.app
-└── qbittorrent.app
+├── qbittorrent.app
+└── zoom.us.app
 
-42 directories, 0 files
+44 directories, 0 files

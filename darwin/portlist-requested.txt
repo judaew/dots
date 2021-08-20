@@ -13,6 +13,7 @@ Packages:
 
 bash
 bash-completion
+bat
 bfs
 cargo2port
 ccache
@@ -20,9 +21,9 @@ chezmoi
 clamav
 cmake
 curl
-dbeaver-community
 dialog
 direnv
+exiftool
 fd
 fzf
 gh
@@ -32,6 +33,7 @@ git-lfs
 gnupg2
 go
 go2port
+graphviz
 htop
 ImageMagick
 jq
@@ -42,6 +44,7 @@ libwebsockets
 lnav
 mas
 mc
+mcfly
 miniserve
 ncdu
 neovim
@@ -51,15 +54,16 @@ pass
 pass-otp
 pass-update
 plantuml
-py-awscli
-py-neovim
-py-pygments
-py-tmuxp
-qalculate-qt
+py39-awscli
+py39-chardet
+py39-neovim
+py39-Pillow
+py39-tmuxp
 ranger
 sqlmap
 stgit
 task
+taskwarrior-tui
 the_silver_searcher
 tig
 tmux
