@@ -1,0 +1,4 @@
+Workarounds:
+
+1. Open Settings -> Cellular -> Cellular Data Optional
+2. Open Voice & Data and select 3G
