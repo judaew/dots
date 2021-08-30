@@ -6,17 +6,12 @@
 ├── Amphetamine.app
 ├── AnyDesk.app
 ├── AppCleaner.app
+├── CLion.app
 ├── Charles.app
 ├── Firefox.app
 ├── GPG Keychain.app
 ├── Google Chrome.app
 ├── HandBrake.app
-├── IDA Freeware 7.6
-│   ├── dbgsrv
-│   ├── ida64.app
-│   ├── idabin -> ida64.app/Contents/MacOS/
-│   └── uninstall.app
-├── Jira.app
 ├── Kaleidoscope.app
 ├── Keka.app
 ├── MacPorts
@@ -24,6 +19,7 @@
 │   ├── Python 3.9
 │   ├── kitty.app
 │   └── pinentry-mac.app
+├── MilkyTracker.app
 ├── Mos.app
 ├── Numbers.app
 ├── Pages.app
@@ -42,9 +38,8 @@
 ├── VK Messenger.app
 ├── VLC.app
 ├── Xcode.app
-├── Zettlr.app
 ├── Zotero.app
 ├── qbittorrent.app
 └── zoom.us.app
 
-44 directories, 0 files
+38 directories, 0 files
