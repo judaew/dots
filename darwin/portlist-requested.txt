@@ -11,6 +11,7 @@ To recreate this list after adding packages, use the follow command:
 
 Packages:
 
+asciidoctorj
 bash
 bash-completion
 bat
@@ -51,6 +52,7 @@ paperkey
 pass
 pass-otp
 pass-update
+pngpaste
 py39-awscli
 py39-neovim
 py39-tmuxp
@@ -62,3 +64,4 @@ tmux
 watch
 wget
 xh
+yamllint

@@ -19,13 +19,11 @@
 │   ├── Python 3.9
 │   ├── kitty.app
 │   └── pinentry-mac.app
-├── MilkyTracker.app
 ├── Mos.app
 ├── Numbers.app
 ├── Pages.app
 ├── Pixelmator Pro.app
 ├── RDM.app
-├── RiseupVPN.app
 ├── SF Symbols.app
 ├── Safari.app
 ├── Sketch.app
@@ -39,7 +37,6 @@
 ├── VLC.app
 ├── Xcode.app
 ├── Zotero.app
-├── qbittorrent.app
-└── zoom.us.app
+└── qbittorrent.app
 
-38 directories, 0 files
+35 directories, 0 files
