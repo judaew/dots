@@ -17,10 +17,11 @@ bash-completion
 bat
 cargo2port
 ccache
-chezmoi
 clamav
+clang-12
 cmake
 curl
+doxygen
 exiftool
 fd
 fzf
@@ -46,6 +47,7 @@ miniserve
 ncdu
 neovim
 ninja
+nvimpager
 openjdk11
 pandoc
 paperkey

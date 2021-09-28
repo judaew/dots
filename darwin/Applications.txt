@@ -24,6 +24,7 @@
 ├── Pages.app
 ├── Pixelmator Pro.app
 ├── RDM.app
+├── RiseupVPN.app
 ├── SF Symbols.app
 ├── Safari.app
 ├── Sketch.app
@@ -39,4 +40,4 @@
 ├── Zotero.app
 └── qbittorrent.app
 
-35 directories, 0 files
+36 directories, 0 files
