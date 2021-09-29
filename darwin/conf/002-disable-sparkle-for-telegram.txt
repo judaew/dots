@@ -1,9 +1,0 @@
-------------------------------------
-Disable Sparkle updates for Telegram
-------------------------------------
-
-Workarounds:
-
-1. Run the following command in the terminal:
-
-   sudo chmod -R 0 ${HOME}/Library/Caches/ru.keepcoder.Telegram/org.sparkle-project.Sparkle/PersistentDownloads
