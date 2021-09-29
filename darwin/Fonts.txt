@@ -15,3 +15,7 @@ Canonical --- https://design.ubuntu.com/font/
     Ubuntu
     Ubuntu Condensed
     Ubuntu Monospace
+
+Microsoft --- https://github.com/microsoft/cascadia-code
+
+    Cascadia Code
