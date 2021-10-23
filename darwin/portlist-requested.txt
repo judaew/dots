@@ -21,6 +21,7 @@ clamav
 clang-12
 cmake
 curl
+direnv
 doxygen
 exiftool
 fd
@@ -41,6 +42,8 @@ lf
 libedit
 libqalculate
 lnav
+lua-language-server
+lua53-luacheck
 mc
 mcfly
 miniserve
@@ -48,7 +51,7 @@ ncdu
 neovim
 ninja
 nvimpager
-openjdk11
+openjdk17
 pandoc
 paperkey
 pass
@@ -58,6 +61,8 @@ pngpaste
 py39-awscli
 py39-neovim
 py39-tmuxp
+scrcpy
+shellcheck
 stgit
 task
 the_silver_searcher

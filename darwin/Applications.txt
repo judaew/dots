@@ -8,6 +8,7 @@
 ├── AppCleaner.app
 ├── CLion.app
 ├── Charles.app
+├── Docker.app
 ├── Firefox.app
 ├── GPG Keychain.app
 ├── Google Chrome.app
@@ -24,7 +25,7 @@
 ├── Pages.app
 ├── Pixelmator Pro.app
 ├── RDM.app
-├── RiseupVPN.app
+├── RiseupVPN
 ├── SF Symbols.app
 ├── Safari.app
 ├── Sketch.app
@@ -40,4 +41,4 @@
 ├── Zotero.app
 └── qbittorrent.app
 
-36 directories, 0 files
+41 directories, 8 files
