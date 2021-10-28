@@ -46,11 +46,11 @@ Dotfiles
 
 * Download and install Neovim plugins:
 
-    # Clone min-pac
-    git clone https://github.com/k-takata/minpac.git ~/.config/nvim/pack/minpac/opt/minpac
+    # Clone packer.nvim
+    git clone --depth 1 https://github.com/wbthomason/packer.nvim ~/.local/share/nvim/site/pack/packer/start/packer.nvim
 
     # Download and install plugins
-    nvim -c ":PackUpdate"
+    nvim -c ":PackInstall"
 
 * Create command line symlinks:
 
