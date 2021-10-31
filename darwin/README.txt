@@ -35,9 +35,10 @@ Packages
 Dotfiles
 -----------------------------------------------
 
-* Cloning repo with dotfiles and apply:
+* Cloning repo and apply:
 
-    chezmoi init git@github.com:judaew/dotfiles.git --apply
+    git clone git@github.com:judaew/dotfiles.git
+    make install
 
 * Change login shell to bash:
 
