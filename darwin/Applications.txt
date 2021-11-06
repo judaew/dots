@@ -9,6 +9,7 @@
 ├── CLion.app
 ├── Charles.app
 ├── Docker.app
+├── Download Shuttle.app
 ├── Firefox.app
 ├── GPG Keychain.app
 ├── Google Chrome.app
@@ -16,7 +17,7 @@
 ├── Kaleidoscope.app
 ├── Keka.app
 ├── MacPorts
-│   ├── Python 3.8
+│   ├── Python 3.10
 │   ├── Python 3.9
 │   ├── kitty.app
 │   └── pinentry-mac.app
@@ -24,7 +25,10 @@
 ├── Numbers.app
 ├── Pages.app
 ├── Pixelmator Pro.app
+├── Pixelorama.app
+├── Quadtastic.app
 ├── RDM.app
+├── Reverso.app
 ├── RiseupVPN
 ├── SF Symbols.app
 ├── Safari.app
@@ -37,8 +41,9 @@
 ├── Utilities
 ├── VK Messenger.app
 ├── VLC.app
+├── XLD.app
 ├── Xcode.app
 ├── Zotero.app
 └── qbittorrent.app
 
-41 directories, 8 files
+45 directories, 8 files
