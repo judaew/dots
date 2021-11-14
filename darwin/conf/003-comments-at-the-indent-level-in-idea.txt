@@ -1,0 +1,12 @@
+----------------------------
+Comments at the indent level
+----------------------------
+
+Workarounds:
+
+1. Open Preferences
+2. Open Code Style -> C/C++ -> Code Generation
+3. Unchech "Line comment at first column" andf check "Add a space at comment
+   start"
+
+See: https://intellij-support.jetbrains.com/hc/en-us/community/posts/206359109/comments/360000263179
