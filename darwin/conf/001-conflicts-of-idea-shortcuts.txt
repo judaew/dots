@@ -19,3 +19,4 @@ Workarounds:
    Input Sources
 2. Disable "Select the previous input source" and "Select next source in Input
    menu"
+
