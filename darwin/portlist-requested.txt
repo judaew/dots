@@ -29,6 +29,7 @@ fzf
 gh
 git
 git-lfs
+gmake
 gnupg2
 go
 go2port
@@ -44,6 +45,7 @@ lua-language-server
 lua53-luacheck
 mcfly
 miniserve
+mpstats
 ncdu
 neovim
 ninja
@@ -68,4 +70,5 @@ tmux
 watch
 wget
 xh
+xld
 yamllint

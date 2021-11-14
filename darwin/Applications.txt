@@ -19,6 +19,7 @@
 ├── MacPorts
 │   ├── Python 3.10
 │   ├── Python 3.9
+│   ├── XLD.app
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
@@ -32,6 +33,7 @@
 ├── RiseupVPN
 ├── SF Symbols.app
 ├── Safari.app
+├── Shazam.app
 ├── Sketch.app
 ├── Sublime Merge.app
 ├── Telegram.app
@@ -41,9 +43,9 @@
 ├── Utilities
 ├── VK Messenger.app
 ├── VLC.app
-├── XLD.app
 ├── Xcode.app
 ├── Zotero.app
-└── qbittorrent.app
+├── qbittorrent.app
+└── strawberry.app
 
-45 directories, 8 files
+47 directories, 8 files
