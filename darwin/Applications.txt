@@ -14,20 +14,20 @@
 ├── GPG Keychain.app
 ├── Google Chrome.app
 ├── HandBrake.app
+├── ImageOptim.app
 ├── Kaleidoscope.app
 ├── Keka.app
 ├── MacPorts
 │   ├── Python 3.10
 │   ├── Python 3.9
 │   ├── XLD.app
+│   ├── kid3.app
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
 ├── Numbers.app
 ├── Pages.app
 ├── Pixelmator Pro.app
-├── Pixelorama.app
-├── Quadtastic.app
 ├── RDM.app
 ├── Reverso.app
 ├── RiseupVPN
@@ -37,6 +37,7 @@
 ├── Sketch.app
 ├── Sublime Merge.app
 ├── Telegram.app
+├── TestFlight.app
 ├── TextMate.app
 ├── Tunnelblick.app
 ├── Typora.app
@@ -48,4 +49,4 @@
 ├── qbittorrent.app
 └── strawberry.app
 
-47 directories, 8 files
+48 directories, 8 files
