@@ -20,10 +20,11 @@ bat
 cargo
 cargo2port
 ccache
-clang-12
+clang-13
 cmake
 cppman
 curl
+dbeaver-community
 direnv
 doxygen
 exiftool
@@ -36,6 +37,7 @@ git-lfs
 gmake
 gnupg2
 go
+go-md2man
 go2port
 htop
 input-source-switcher
@@ -46,6 +48,7 @@ kitty
 lf
 libqalculate
 lnav
+lowdown
 lua-language-server
 lua53-luacheck
 mcfly
