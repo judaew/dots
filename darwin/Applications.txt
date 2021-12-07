@@ -17,6 +17,7 @@
 ├── Kaleidoscope.app
 ├── Keka.app
 ├── MacPorts
+│   ├── Aseprite.app
 │   ├── DBeaver.app
 │   ├── Python 3.10
 │   ├── Python 3.9
@@ -28,6 +29,7 @@
 ├── Numbers.app
 ├── Pages.app
 ├── Pixelmator Pro.app
+├── Pixelorama.app
 ├── RDM.app
 ├── Reverso.app
 ├── RiseupVPN
@@ -44,9 +46,10 @@
 ├── Utilities
 ├── VK Messenger.app
 ├── VLC.app
+├── VMware Fusion.app
 ├── Xcode.app
 ├── Zotero.app
 ├── qbittorrent.app
 └── strawberry.app
 
-48 directories, 8 files
+51 directories, 8 files

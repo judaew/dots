@@ -11,7 +11,10 @@ To recreate this list after adding packages, use the follow command:
 
 Packages:
 
+arm-none-eabi-gcc
+arm-none-eabi-gdb
 asciidoctorj
+Aseprite
 autoconf
 automake
 bash
@@ -31,13 +34,13 @@ exiftool
 fd
 ffmpeg
 fzf
+gdb
 gh
 git
 git-lfs
 gmake
 gnupg2
 go
-go-md2man
 go2port
 htop
 input-source-switcher
@@ -48,7 +51,6 @@ kitty
 lf
 libqalculate
 lnav
-lowdown
 lua-language-server
 lua53-luacheck
 mcfly
@@ -61,14 +63,13 @@ nvimpager
 openjdk17
 optipng
 pandoc
-paperkey
 pass
 pass-otp
-pass-update
 pngpaste
 py310-awscli
 py310-neovim
 py310-tmuxp
+realpath
 rust
 shellcheck
 stgit
@@ -80,5 +81,4 @@ watch
 wget
 xh
 xld
-yamllint
 yank
