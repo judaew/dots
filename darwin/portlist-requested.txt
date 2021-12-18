@@ -46,7 +46,6 @@ htop
 input-source-switcher
 jpegoptim
 jq
-kid3
 kitty
 lf
 libqalculate
@@ -68,7 +67,6 @@ pass-otp
 pngpaste
 py310-awscli
 py310-neovim
-py310-tmuxp
 realpath
 rust
 shellcheck
@@ -80,5 +78,4 @@ tmux
 watch
 wget
 xh
-xld
 yank

@@ -11,6 +11,7 @@
 ├── Docker.app
 ├── Download Shuttle.app
 ├── Firefox.app
+├── FreeCAD.app
 ├── Google Chrome.app
 ├── HandBrake.app
 ├── ImageOptim.app
@@ -21,15 +22,14 @@
 │   ├── DBeaver.app
 │   ├── Python 3.10
 │   ├── Python 3.9
-│   ├── XLD.app
-│   ├── kid3.app
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
 ├── Numbers.app
+├── OpenSCAD.app
 ├── Pages.app
 ├── Pixelmator Pro.app
-├── Pixelorama.app
+├── PureRef.app
 ├── RDM.app
 ├── Reverso.app
 ├── RiseupVPN
