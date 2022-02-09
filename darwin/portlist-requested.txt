@@ -11,9 +11,6 @@ To recreate this list after adding packages, use the follow command:
 
 Packages:
 
-arm-none-eabi-gcc
-arm-none-eabi-gdb
-asciidoctorj
 Aseprite
 autoconf
 automake
@@ -23,18 +20,19 @@ bat
 cargo
 cargo2port
 ccache
+cctools
 clang-13
 cmake
+cmake-language-server
 cppman
 curl
-dbeaver-community
+dialog
 direnv
 doxygen
 exiftool
 fd
 ffmpeg
 fzf
-gdb
 gh
 git
 git-lfs
@@ -49,6 +47,7 @@ jq
 kitty
 lf
 libqalculate
+lldb-13
 lnav
 lua-language-server
 lua53-luacheck
@@ -64,18 +63,17 @@ optipng
 pandoc
 pass
 pass-otp
-pngpaste
 py310-awscli
 py310-neovim
 realpath
 rust
 shellcheck
-stgit
+sudo
 task
+taskwarrior-tui
 the_silver_searcher
 tig
 tmux
 watch
 wget
-xh
 yank

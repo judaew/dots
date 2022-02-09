@@ -11,32 +11,30 @@
 ├── Docker.app
 ├── Download Shuttle.app
 ├── Firefox.app
-├── FreeCAD.app
 ├── Google Chrome.app
+├── GrandPerspective.app
 ├── HandBrake.app
 ├── ImageOptim.app
 ├── Kaleidoscope.app
 ├── Keka.app
 ├── MacPorts
 │   ├── Aseprite.app
-│   ├── DBeaver.app
 │   ├── Python 3.10
 │   ├── Python 3.9
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
 ├── Numbers.app
-├── OpenSCAD.app
 ├── Pages.app
 ├── Pixelmator Pro.app
-├── PureRef.app
+├── Psst.app
 ├── RDM.app
-├── Reverso.app
 ├── RiseupVPN
 ├── SF Symbols.app
 ├── Safari.app
 ├── Shazam.app
 ├── Sketch.app
+├── Spotify.app
 ├── Sublime Merge.app
 ├── Telegram.app
 ├── TestFlight.app
@@ -52,4 +50,4 @@
 ├── qbittorrent.app
 └── strawberry.app
 
-51 directories, 8 files
+49 directories, 8 files
