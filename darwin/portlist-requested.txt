@@ -11,7 +11,7 @@ To recreate this list after adding packages, use the follow command:
 
 Packages:
 
-Aseprite
+add
 autoconf
 automake
 bash
@@ -21,7 +21,7 @@ cargo
 cargo2port
 ccache
 cctools
-clang-13
+clang-14
 cmake
 cmake-language-server
 cppman
@@ -40,14 +40,18 @@ gmake
 gnupg2
 go
 go2port
+HexFiend
 htop
+hunspell
+hunspell-dict-uk_UA
 input-source-switcher
 jpegoptim
 jq
 kitty
 lf
 libqalculate
-lldb-13
+lldb-14
+llvm-14
 lnav
 lua-language-server
 lua53-luacheck
@@ -58,13 +62,17 @@ ncdu
 neovim
 ninja
 nvimpager
-openjdk17
+openjdk18-temurin
 optipng
 pandoc
+paperkey
 pass
 pass-otp
+pwgen
 py310-awscli
 py310-neovim
+qalculate-qt
+rdfind
 realpath
 rust
 shellcheck

@@ -8,27 +8,33 @@
 ├── AppCleaner.app
 ├── CLion.app
 ├── Charles.app
+├── Cloudflare WARP.app
 ├── Docker.app
 ├── Download Shuttle.app
+├── Factorio.app
 ├── Firefox.app
 ├── Google Chrome.app
 ├── GrandPerspective.app
 ├── HandBrake.app
+├── Hotspot Shield.app
 ├── ImageOptim.app
 ├── Kaleidoscope.app
 ├── Keka.app
 ├── MacPorts
-│   ├── Aseprite.app
+│   ├── Hex Fiend.app
 │   ├── Python 3.10
 │   ├── Python 3.9
 │   ├── kitty.app
-│   └── pinentry-mac.app
+│   ├── pinentry-mac.app
+│   └── qalculate-qt.app
 ├── Mos.app
+├── Nova Drift.app
 ├── Numbers.app
+├── OnyX.app
 ├── Pages.app
 ├── Pixelmator Pro.app
-├── Psst.app
 ├── RDM.app
+├── RimWorld.app
 ├── RiseupVPN
 ├── SF Symbols.app
 ├── Safari.app
@@ -36,13 +42,13 @@
 ├── Sketch.app
 ├── Spotify.app
 ├── Sublime Merge.app
+├── Telegram Lite.app
 ├── Telegram.app
 ├── TestFlight.app
 ├── TextMate.app
 ├── Tunnelblick.app
 ├── Typora.app
 ├── Utilities
-├── VK Messenger.app
 ├── VLC.app
 ├── VMware Fusion.app
 ├── Xcode.app
@@ -50,4 +56,4 @@
 ├── qbittorrent.app
 └── strawberry.app
 
-49 directories, 8 files
+58 directories, 16 files
