@@ -5,6 +5,7 @@
 /Applications/
 ├── Amphetamine.app
 ├── AppCleaner.app
+├── Audacity.app
 ├── Blender.app
 ├── CLion.app
 ├── Charles.app
@@ -16,11 +17,14 @@
 ├── Hotspot Shield.app
 ├── Keka.app
 ├── MacPorts
+│   ├── DBeaver.app
 │   ├── Python 3.10
+│   ├── SheepIt.app
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
 ├── Numbers.app
+├── Obsidian.app
 ├── OmegaT.app
 ├── OnyX.app
 ├── OpenMTP.app
@@ -36,7 +40,8 @@
 ├── Utilities
 ├── VLC.app
 ├── VMware Fusion.app
+├── Visual Studio Code.app
 ├── Zotero.app
 └── qbittorrent.app
 
-35 directories, 0 files
+40 directories, 0 files
