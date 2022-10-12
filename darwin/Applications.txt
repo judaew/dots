@@ -10,14 +10,17 @@
 ├── CLion.app
 ├── Charles.app
 ├── Docker.app
+├── Download Shuttle.app
 ├── Firefox.app
 ├── GrandPerspective.app
 ├── HandBrake.app
 ├── Hex Fiend.app
 ├── Hotspot Shield.app
 ├── Keka.app
+├── Kerbal Space Program
 ├── MacPorts
 │   ├── DBeaver.app
+│   ├── LanguageTool.app
 │   ├── Python 3.10
 │   ├── SheepIt.app
 │   ├── kitty.app
@@ -28,6 +31,7 @@
 ├── OmegaT.app
 ├── OnyX.app
 ├── OpenMTP.app
+├── OxygenNotIncluded.app
 ├── Pages.app
 ├── Pixelmator Pro.app
 ├── RDM.app
@@ -44,4 +48,4 @@
 ├── Zotero.app
 └── qbittorrent.app
 
-40 directories, 0 files
+54 directories, 5 files

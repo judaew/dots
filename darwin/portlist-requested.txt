@@ -12,6 +12,7 @@ To recreate this list after adding packages, use the follow command:
 Packages:
 
 7zip
+asciinema
 autoconf
 automake
 bash
@@ -52,14 +53,14 @@ hunspell-dict-uk_UA
 hunspell-en_US
 ImageMagick
 input-source-switcher
-jdk19
 jq
 kitty
+LanguageTool
 less
 lf
 libqalculate
-lldb-14
-llvm-14
+lldb-15
+llvm-15
 lnav
 lua-language-server
 lua53-luacheck
@@ -94,7 +95,6 @@ sheepit-client
 shellcheck
 sudo
 task
-the_silver_searcher
 tig
 tmux
 watch
