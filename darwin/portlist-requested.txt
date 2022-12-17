@@ -7,28 +7,29 @@ Install them with the followin command:
 
 To recreate this list after adding packages, use the follow command:
 
-    portlist-create
+    port-portlist.sh
 
 Packages:
 
 7zip
-asciinema
 autoconf
 automake
 bash
 bash-completion
 bat
+blkmv
 cargo
 cargo2port
 ccache
 cctools
-clang-14
+clang-15
 cmake
 cmake-language-server
 coreutils
 cppcheck
 cppman
 curl
+curl-ca-bundle
 dbeaver-community
 diffutils
 direnv
@@ -40,6 +41,8 @@ ffmpeg
 findutils
 flatbuffers
 fzf
+gawk
+gcc12
 gh
 git
 git-lfs
@@ -48,11 +51,12 @@ gnupg2
 gnutar
 go
 go2port
+grep
+gsed
 htop
-hunspell-dict-uk_UA
-hunspell-en_US
 ImageMagick
 input-source-switcher
+jdk17
 jq
 kitty
 LanguageTool
@@ -68,35 +72,31 @@ makedepend
 makeself
 mcfly
 miniserve
-moreutils
 mpstats
 ncdu
 neovim-devel
 ninja
-optipng
 pandoc
-paperkey
 pass
 pass-otp
-pdfgrep
 pinentry
-pinentry-mac
+pkgconfig
 pwgen
-py310-awscli
 py310-neovim
-py310-tmuxp
+py311-awscli
+py311-tmuxp
 pyright
-renameutils
+python311
 riff
 ripgrep
 rust
 sharutils
-sheepit-client
 shellcheck
 sudo
 task
 tig
 tmux
+tree
 watch
 wget
-yank
+yt-dlp

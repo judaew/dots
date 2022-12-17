@@ -3,40 +3,44 @@
 <
 
 /Applications/
+├── AShortHike.app
 ├── Amphetamine.app
 ├── AppCleaner.app
 ├── Audacity.app
 ├── Blender.app
 ├── CLion.app
+├── Cataclysm.app
 ├── Charles.app
+├── Cloudflare WARP.app
 ├── Docker.app
 ├── Download Shuttle.app
 ├── Firefox.app
 ├── GrandPerspective.app
 ├── HandBrake.app
-├── Hex Fiend.app
-├── Hotspot Shield.app
 ├── Keka.app
-├── Kerbal Space Program
 ├── MacPorts
 │   ├── DBeaver.app
 │   ├── LanguageTool.app
 │   ├── Python 3.10
-│   ├── SheepIt.app
-│   ├── kitty.app
-│   └── pinentry-mac.app
+│   ├── Python 3.11
+│   └── kitty.app
 ├── Mos.app
 ├── Numbers.app
 ├── Obsidian.app
 ├── OmegaT.app
 ├── OnyX.app
 ├── OpenMTP.app
-├── OxygenNotIncluded.app
 ├── Pages.app
 ├── Pixelmator Pro.app
+├── Qt
+│   ├── 6.4.1
+│   ├── Qt Creator.app -> /opt/Qt/Qt Creator.app/
+│   └── Qt Maintenance Tool.app
+├── Qt Maintenance Tool.app
 ├── RDM.app
+├── Read CHM.app
 ├── SF Symbols.app
-├── Safari.app
+├── Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
 ├── Sublime Merge.app
 ├── Telegram.app
 ├── TextMate.app
@@ -44,8 +48,9 @@
 ├── Utilities
 ├── VLC.app
 ├── VMware Fusion.app
-├── Visual Studio Code.app
+├── Xcode.app
+├── Zeal.app
 ├── Zotero.app
 └── qbittorrent.app
 
-54 directories, 5 files
+47 directories, 2 files
