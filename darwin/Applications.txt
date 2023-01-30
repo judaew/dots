@@ -3,13 +3,11 @@
 <
 
 /Applications/
-├── AShortHike.app
 ├── Amphetamine.app
 ├── AppCleaner.app
 ├── Audacity.app
 ├── Blender.app
 ├── CLion.app
-├── Cataclysm.app
 ├── Charles.app
 ├── Cloudflare WARP.app
 ├── Docker.app
@@ -18,12 +16,14 @@
 ├── GrandPerspective.app
 ├── HandBrake.app
 ├── Keka.app
+├── MacDown.app
 ├── MacPorts
 │   ├── DBeaver.app
 │   ├── LanguageTool.app
 │   ├── Python 3.10
 │   ├── Python 3.11
-│   └── kitty.app
+│   ├── kitty.app
+│   └── pinentry-mac.app
 ├── Mos.app
 ├── Numbers.app
 ├── Obsidian.app
@@ -41,6 +41,7 @@
 ├── Read CHM.app
 ├── SF Symbols.app
 ├── Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
+├── StarUML.app
 ├── Sublime Merge.app
 ├── Telegram.app
 ├── TextMate.app
@@ -49,7 +50,6 @@
 ├── VLC.app
 ├── VMware Fusion.app
 ├── Xcode.app
-├── Zeal.app
 ├── Zotero.app
 └── qbittorrent.app
 

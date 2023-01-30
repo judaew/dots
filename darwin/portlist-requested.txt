@@ -12,6 +12,7 @@ To recreate this list after adding packages, use the follow command:
 Packages:
 
 7zip
+add
 autoconf
 automake
 bash
@@ -24,7 +25,6 @@ ccache
 cctools
 clang-15
 cmake
-cmake-language-server
 coreutils
 cppcheck
 cppman
@@ -54,6 +54,7 @@ go2port
 grep
 gsed
 htop
+httrack
 ImageMagick
 input-source-switcher
 jdk17
@@ -80,6 +81,7 @@ pandoc
 pass
 pass-otp
 pinentry
+pinentry-mac
 pkgconfig
 pwgen
 py310-neovim
@@ -92,6 +94,7 @@ ripgrep
 rust
 sharutils
 shellcheck
+stgit
 sudo
 task
 tig
