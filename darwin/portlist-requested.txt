@@ -51,6 +51,7 @@ gnupg2
 gnutar
 go
 go2port
+gopls
 grep
 gsed
 htop
@@ -60,7 +61,6 @@ input-source-switcher
 jdk17
 jq
 kitty
-LanguageTool
 less
 lf
 libqalculate
@@ -78,6 +78,7 @@ ncdu
 neovim-devel
 ninja
 pandoc
+paperkey
 pass
 pass-otp
 pinentry

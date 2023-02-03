@@ -16,10 +16,10 @@
 ├── GrandPerspective.app
 ├── HandBrake.app
 ├── Keka.app
+├── LanguageTool.app
 ├── MacDown.app
 ├── MacPorts
 │   ├── DBeaver.app
-│   ├── LanguageTool.app
 │   ├── Python 3.10
 │   ├── Python 3.11
 │   ├── kitty.app
