@@ -6,8 +6,6 @@
 ├── Amphetamine.app
 ├── AppCleaner.app
 ├── Audacity.app
-├── Blender.app
-├── CLion.app
 ├── Charles.app
 ├── Cloudflare WARP.app
 ├── Docker.app
@@ -25,32 +23,31 @@
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
-├── Numbers.app
 ├── Obsidian.app
-├── OmegaT.app
-├── OnyX.app
 ├── OpenMTP.app
-├── Pages.app
-├── Pixelmator Pro.app
+├── Poedit.app
 ├── Qt
-│   ├── 6.4.1
+│   ├── Assistant.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/Assistant.app
+│   ├── Designer.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/Designer.app
+│   ├── Linguist.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/Linguist.app
 │   ├── Qt Creator.app -> /opt/Qt/Qt Creator.app/
-│   └── Qt Maintenance Tool.app
-├── Qt Maintenance Tool.app
+│   ├── Qt Design Studio.app -> /opt/Qt/QtDesignStudio/Qt Design Studio.app
+│   ├── Qt Maintenance Tool.app
+│   ├── pixeltool.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/pixeltool.app
+│   └── qdbusviewer.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/qdbusviewer.app
 ├── RDM.app
-├── Read CHM.app
-├── SF Symbols.app
 ├── Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
 ├── StarUML.app
 ├── Sublime Merge.app
+├── Sublime Text.app
 ├── Telegram.app
 ├── TextMate.app
-├── Tunnelblick.app
+├── Tiles.app
 ├── Utilities
 ├── VLC.app
-├── VMware Fusion.app
 ├── Xcode.app
 ├── Zotero.app
+├── krita.app
 └── qbittorrent.app
 
-47 directories, 2 files
+45 directories, 1 file

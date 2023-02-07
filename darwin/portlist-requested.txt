@@ -12,7 +12,6 @@ To recreate this list after adding packages, use the follow command:
 Packages:
 
 7zip
-add
 autoconf
 automake
 bash
@@ -22,7 +21,6 @@ blkmv
 cargo
 cargo2port
 ccache
-cctools
 clang-15
 cmake
 coreutils
@@ -34,15 +32,12 @@ dbeaver-community
 diffutils
 direnv
 doxygen
-dud
 exiftool
 fd
 ffmpeg
 findutils
-flatbuffers
 fzf
 gawk
-gcc12
 gh
 git
 git-lfs
@@ -69,7 +64,6 @@ llvm-15
 lnav
 lua-language-server
 lua53-luacheck
-makedepend
 makeself
 mcfly
 miniserve
@@ -77,23 +71,22 @@ mpstats
 ncdu
 neovim-devel
 ninja
+openssl3
 pandoc
 paperkey
 pass
 pass-otp
-pinentry
 pinentry-mac
 pkgconfig
 pwgen
-py310-neovim
 py311-awscli
+py311-neovim
 py311-tmuxp
 pyright
 python311
 riff
 ripgrep
 rust
-sharutils
 shellcheck
 stgit
 sudo
@@ -104,3 +97,4 @@ tree
 watch
 wget
 yt-dlp
+zstd
