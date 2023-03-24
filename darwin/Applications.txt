@@ -4,15 +4,19 @@
 
 /Applications/
 ├── Amphetamine.app
+├── AnyDesk.app
 ├── AppCleaner.app
 ├── Audacity.app
 ├── Charles.app
 ├── Cloudflare WARP.app
+├── Cutter.app
 ├── Docker.app
 ├── Download Shuttle.app
 ├── Firefox.app
+├── GIMP.app
 ├── GrandPerspective.app
 ├── HandBrake.app
+├── Hash.app
 ├── Keka.app
 ├── LanguageTool.app
 ├── MacDown.app
@@ -37,17 +41,16 @@
 │   └── qdbusviewer.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/qdbusviewer.app
 ├── RDM.app
 ├── Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
+├── Space Station 14 Launcher.app
 ├── StarUML.app
 ├── Sublime Merge.app
 ├── Sublime Text.app
 ├── Telegram.app
-├── TextMate.app
 ├── Tiles.app
 ├── Utilities
 ├── VLC.app
 ├── Xcode.app
 ├── Zotero.app
-├── krita.app
 └── qbittorrent.app
 
-45 directories, 1 file
+49 directories, 1 file
