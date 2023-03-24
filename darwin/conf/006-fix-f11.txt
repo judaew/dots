@@ -1,0 +1,9 @@
+-----------------------------------------------
+Use F11 as function key instead to Show Desktop
+-----------------------------------------------
+
+Workarounds:
+
+1. Open Apple menu -> System Preferences -> Keyboard -> Shortcuts ->
+   Mission Control
+2. Disable "Show Desktop"
