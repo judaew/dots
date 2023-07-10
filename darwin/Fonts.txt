@@ -19,3 +19,7 @@ Canonical --- https://design.ubuntu.com/font/
 Microsoft --- https://github.com/microsoft/cascadia-code
 
     Cascadia Code
+
+NerdFonts --- https://www.nerdfonts.com/font-downloads
+
+    NerdFontsSymbolsOnly
