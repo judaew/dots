@@ -13,8 +13,9 @@
 ├── Docker.app
 ├── Download Shuttle.app
 ├── Firefox.app
-├── GIMP.app
+├── FontTools
 ├── GrandPerspective.app
+├── Hammerspoon.app
 ├── HandBrake.app
 ├── Hash.app
 ├── Keka.app
@@ -27,30 +28,26 @@
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
+├── Notion.app
+├── Numbers.app
 ├── Obsidian.app
-├── OpenMTP.app
+├── Pixelmator Pro.app
 ├── Poedit.app
-├── Qt
-│   ├── Assistant.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/Assistant.app
-│   ├── Designer.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/Designer.app
-│   ├── Linguist.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/Linguist.app
-│   ├── Qt Creator.app -> /opt/Qt/Qt Creator.app/
-│   ├── Qt Design Studio.app -> /opt/Qt/QtDesignStudio/Qt Design Studio.app
-│   ├── Qt Maintenance Tool.app
-│   ├── pixeltool.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/pixeltool.app
-│   └── qdbusviewer.app -> /opt/Qt/QtDesignStudio/qt6_design_studio_reduced_version/bin/qdbusviewer.app
 ├── RDM.app
+├── Read CHM.app
 ├── Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
-├── Space Station 14 Launcher.app
 ├── StarUML.app
 ├── Sublime Merge.app
 ├── Sublime Text.app
+├── Table Tool.app
 ├── Telegram.app
 ├── Tiles.app
 ├── Utilities
 ├── VLC.app
-├── Xcode.app
+├── VMware Fusion.app
+├── Xcode-beta.app
 ├── Zotero.app
+├── goxel.app
 └── qbittorrent.app
 
-49 directories, 1 file
+47 directories, 0 files
