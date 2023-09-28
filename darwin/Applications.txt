@@ -8,14 +8,15 @@
 ├── AppCleaner.app
 ├── Audacity.app
 ├── Charles.app
-├── Cloudflare WARP.app
+├── Citizen Sleeper.app
+├── ClearVPN.app
 ├── Cutter.app
+├── DB Browser for SQLite.app
 ├── Docker.app
 ├── Download Shuttle.app
 ├── Firefox.app
 ├── FontTools
 ├── GrandPerspective.app
-├── Hammerspoon.app
 ├── HandBrake.app
 ├── Hash.app
 ├── Keka.app
@@ -23,31 +24,45 @@
 ├── MacDown.app
 ├── MacPorts
 │   ├── DBeaver.app
-│   ├── Python 3.10
 │   ├── Python 3.11
 │   ├── kitty.app
 │   └── pinentry-mac.app
 ├── Mos.app
-├── Notion.app
 ├── Numbers.app
 ├── Obsidian.app
 ├── Pixelmator Pro.app
 ├── Poedit.app
 ├── RDM.app
 ├── Read CHM.app
+├── RimWorld.app
+│   ├── Data
+│   ├── EULA.txt
+│   ├── How to install Ideology.txt
+│   ├── How to install Royalty.txt
+│   ├── Licenses.txt
+│   ├── ModUpdating.txt
+│   ├── Mods
+│   ├── Readme.txt
+│   ├── ScenarioPreview.jpg
+│   ├── Source
+│   └── Version.txt
 ├── Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
+├── Signal.app
+├── Space Station 14 Launcher.app
 ├── StarUML.app
+├── Stardeus.app
 ├── Sublime Merge.app
 ├── Sublime Text.app
+├── TL Legacy.app
 ├── Table Tool.app
 ├── Telegram.app
 ├── Tiles.app
 ├── Utilities
 ├── VLC.app
 ├── VMware Fusion.app
-├── Xcode-beta.app
+├── Xcode.app
 ├── Zotero.app
 ├── goxel.app
 └── qbittorrent.app
 
-47 directories, 0 files
+54 directories, 8 files
