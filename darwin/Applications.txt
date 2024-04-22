@@ -7,6 +7,8 @@
 ├── AnyDesk.app
 ├── AppCleaner.app
 ├── Audacity.app
+├── Bit Slicer.app
+├── Cataclysm.app
 ├── Charles.app
 ├── ClearVPN.app
 ├── Cutter.app
@@ -14,11 +16,9 @@
 ├── Docker.app
 ├── Download Shuttle.app
 ├── Firefox.app
-├── Games
-│   ├── Space Station 14 Launcher.app
-│   └── TL Legacy.app
 ├── GrandPerspective.app
 ├── HandBrake.app
+├── JSON Viewer.app
 ├── Keka.app
 ├── LanguageTool.app
 ├── MacDown.app
@@ -29,21 +29,27 @@
 │   ├── Python 3.12
 │   ├── kitty.app
 │   └── pinentry-mac.app
+├── Maccy.app
 ├── Mos.app
 ├── Numbers.app
 ├── Obsidian.app
-├── OpenAI Translator.app
+├── Pages.app
+├── Pasteboard Viewer.app
+├── Peglin.app
 ├── Pixelmator Pro.app
 ├── Poedit.app
 ├── RDM.app
 ├── Read CHM.app
 ├── Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
 ├── Signal.app
+├── Space Station 14 Launcher.app
 ├── StarUML.app
 ├── Sublime Merge.app
 ├── Sublime Text.app
+├── TL Legacy.app
 ├── Table Tool.app
 ├── Telegram.app
+├── Thunderbird.app
 ├── Tiles.app
 ├── Utilities
 ├── VLC.app
@@ -52,4 +58,4 @@
 ├── goxel.app
 └── qbittorrent.app
 
-49 directories, 0 files
+55 directories, 0 files
