@@ -7,7 +7,6 @@ bash
 bash-language-server
 bat
 bear
-bind
 bluez-deprecated-tools
 bluez-utils
 borg
@@ -15,7 +14,6 @@ btrfs-progs
 buildah
 charles
 chezmoi
-clion
 cloudflare-warp-nox-bin
 colord-kde
 cronie
@@ -23,7 +21,6 @@ ctags
 cuda
 darktable
 dbeaver
-ddgr
 direnv
 dockerfile-language-server
 dolphin
@@ -34,7 +31,6 @@ editorconfig-checker
 efibootmgr
 efm-langserver
 emacs-pgtk-igc-git
-eternalterminal
 exfatprogs
 extra-cmake-modules
 fd
@@ -49,7 +45,6 @@ foot-terminfo-git
 freetype2
 fuse-overlayfs
 fzf
-gamemode
 gapless
 ghq
 gimp
@@ -74,7 +69,6 @@ hunspell
 hunspell-en_us
 hunspell-ru
 hunspell-uk
-inotify-tools
 intel-oneapi-common
 intel-oneapi-compiler-shared-runtime-libs
 intel-oneapi-mkl
@@ -92,13 +86,10 @@ kclock
 kcolorchooser
 kdegraphics-thumbnailers
 kdialog
-kdiff3
 kimageformats
 kio-admin
-kitty
 kjournald
 kleopatra
-krdc
 ksystemlog
 kwalletmanager
 kweather
@@ -114,8 +105,6 @@ libqalculate
 libva-nvidia-driver
 libva-utils
 libvdpau
-libvips
-libvncserver
 linux
 linux-firmware-intel
 linux-firmware-nvidia
@@ -136,8 +125,6 @@ miniserve
 mold
 mpv
 ncdu
-neocmakelsp
-neovim
 networkmanager
 ninja
 nmap
@@ -146,11 +133,8 @@ noto-fonts-cjk
 ntfs-3g
 nuspell
 nvidia-open
-nvidia-settings
 nvidia-utils
-nvme-cli
 nvtop
-ocenaudio-bin
 oha
 okular
 ollama
@@ -176,7 +160,6 @@ polkit-kde-agent
 power-profiles-daemon
 pwgen
 pyright
-python-pip
 qbittorrent
 qwen-code
 rclone
@@ -187,7 +170,6 @@ rust
 rust-analyzer
 rustdesk-bin
 sddm
-sdl2_image
 shellcheck
 shotcut
 spectacle
@@ -197,17 +179,10 @@ sublime-merge
 sudo
 systemsettings
 telegram-desktop
-tesseract-data-eng
-tesseract-data-rus
-tesseract-data-ukr
 tig
 tmuxp
-translate-shell
-trash-cli
 tree
-tree-sitter-cli
 ttc-iosevka
-ttf-apple-emoji
 ttf-dejavu
 ttf-fira-sans
 ttf-iosevkaterm-nerd
