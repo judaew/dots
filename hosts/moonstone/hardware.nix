@@ -5,7 +5,7 @@
   # --------------------
   hardware.nvidia = {
     open = true;
-    # branch = latest;
+    branch = "latest";
     modesetting.enable = true;
     powerManagement.enable = true;
   };
