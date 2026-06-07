@@ -2,8 +2,8 @@
   description = "judaew's Nix configuration for NixOS";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     # home-manager = {
     #   url = "github:nix-community/home-manager";
@@ -18,35 +18,30 @@
     # TODO: nixpak/nixpkak, numtide/llm-agents.nix
   };
 
-  outputs = { self, nixpkgs, nixpkgs-stable, emacs-overlay, ... }:
+  outputs = inputs @ { self, nixpkgs, ... }:
   let
-    system = "x86_64-linux";
-
-    config = {
-      allowUnfree = true;
+    hosts = {
+      moonstone = "x86_64-linux";
+      olivine = "x86_64-darwin";
     };
 
-    unstablePkgs = import nixpkgs {
-      inherit system config;
-    };
-
-    emacsPkgs = import nixpkgs {
-      inherit system config;
-      overlays = [ emacs-overlay.overlay ];
-    };
+  mkNixOS = hostname: system: nixpkgs.lib.nixosSystem {
+    inherit system;
+    specialArgs = { inherit inputs; inherit hostname; };
+    modules = [ ./hosts/${hostname}/configuration.nix ];
+  };
   in {
-    nixosConfigurations.moonstone = nixpkgs-stable.lib.nixosSystem {
-      inherit system;
+    nixosConfigurations = nixpkgs.lib.mapAttrs mkNixOS hosts;
 
-      specialArgs = {
-        unstablePkgs = unstablePkgs;
-        emacsPkgs = emacsPkgs;
-      };
+  # in {
+  #   nixosConfigurations.moonstone = nixpkgs.lib.nixosSystem {
+  #     inherit system;
+  #     specialArgs = { inherit inputs; };
 
-      modules = [
-        ./configuration.nix
-        ./packages.nix
-      ];
-    };
+  #     modules = [
+  #       ./configuration.nix
+  #       ./packages.nix
+  #     ];
+  #   };
   };
 }

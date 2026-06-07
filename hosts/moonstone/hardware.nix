@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   # --- GPU (NVIDIA) ---
@@ -20,6 +20,9 @@
   # ------------------------------------
   hardware.bluetooth.enable = true;
   networking.networkmanager.enable = true;
+
+  # Use modern nft backend instead of iptables
+  networking.nftables.enable = true;
 
   # Configure network proxy if necessary
   # networking.proxy.default = "http://user:password@proxy:port/";
@@ -70,6 +73,9 @@
       allowDiscards = true;
     };
   };
+
+  # UI
+  boot.plymouth.enable = true;
 
   # --- Kernel ---
   # --------------

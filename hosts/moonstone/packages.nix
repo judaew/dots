@@ -1,4 +1,4 @@
-{ config, lib, pkgs, unstablePkgs, emacsPkgs, ... }:
+{ lib, pkgs, inputs, ... }:
 
 {
   nixpkgs.config = {
@@ -8,13 +8,54 @@
     joypixels.acceptLicense = true;
   };
 
+  nixpkgs.overlays = [
+    # nixpkgs-unstable prefix
+    (final: prev: {
+      unstable = import inputs.nixpkgs-unstable {
+        inherit (prev) system;
+        config = prev.config // {
+          allowUnfree = true;
+        };
+      };
+    })
+
+    # enable emacs-overlay
+    inputs.emacs-overlay.overlays.default
+
+    # Fix openldap for bottles pkg
+    (final: prev: {
+      openldap = prev.openldap.overrideAttrs (old: {
+        doCheck = false;
+      });
+    })
+
+    # Fix for firefoxpwa
+    (final: prev: {
+      firefoxpwa-unwrapped = prev.firefoxpwa-unwrapped.overrideAttrs (old: {
+        postInstall =
+          (old.postInstall or "")
+          + ''
+        mkdir -p $out/lib/firefoxpwa
+          '';
+      });
+    })
+
+    # Fix for firefoxpwa (old)
+    # (final: prev: {
+    #   firefoxpwa = (import (builtins.fetchTarball {
+    #     url = "https://github.com/NixOS/nixpkgs/archive/refs/pull/525720/head.tar.gz";
+    #     sha256 = "sha256:106is7a2ajg6giz9rig7xzgp8ghywwnkmw07wc286g5x8qqc8xsq";
+    #   }) { system = prev.system; }).firefoxpwa;
+    # })
+  ];
+
   # --- SERVICES ---
 
   services.emacs = {
     enable = true;
     defaultEditor = true;
     # package = pkgs.emacs-git-pgtk;
-    package = emacsPkgs.emacs-git-pgtk.overrideAttrs (old: {
+    package = pkgs.emacs-git-pgtk.overrideAttrs (old: {
       src = pkgs.fetchFromGitHub {
         owner = "emacs-mirror";
         repo = "emacs";
@@ -53,34 +94,6 @@
   };
   programs.direnv.enable = true;
   programs.java.enable = true;
-
-  nixpkgs.overlays = [
-    # FIXME: fix for bottles pkgs
-    (final: prev: {
-      openldap = prev.openldap.overrideAttrs (old: {
-        doCheck = false;
-      });
-    })
-
-    # FIXME: fix for firefoxpwa
-    (final: prev: {
-      firefoxpwa-unwrapped = prev.firefoxpwa-unwrapped.overrideAttrs (old: {
-        postInstall =
-          (old.postInstall or "")
-          + ''
-        mkdir -p $out/lib/firefoxpwa
-          '';
-      });
-    })
-
-    # FIXME: fix for firefoxpwa
-    # (final: prev: {
-    #   firefoxpwa = (import (builtins.fetchTarball {
-    #     url = "https://github.com/NixOS/nixpkgs/archive/refs/pull/525720/head.tar.gz";
-    #     sha256 = "sha256:106is7a2ajg6giz9rig7xzgp8ghywwnkmw07wc286g5x8qqc8xsq";
-    #   }) { system = prev.system; }).firefoxpwa;
-    # })
-  ];
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
