@@ -1,5 +1,3 @@
-{ ... }:
-
 {
   nix.gc = {
     automatic = true;
