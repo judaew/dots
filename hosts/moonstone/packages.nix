@@ -46,6 +46,16 @@
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
 
+  programs.dconf.profiles.user.databases = [{
+    settings = {
+      "org/gnome/mutter" = {
+        experimental-features = [
+          "autoclose-xwayland" # automatically terminates Xwayland if all relevant X11 clients are gone
+          "kms-modifiers" # allocate scanout buffers using "explicit modifiers" if your graphics driver supports it. Uncomment if you want to test NVIDIA optimizations
+        ];
+      };
+    };
+  }];
 
   programs.nautilus-open-any-terminal = {
     enable = true;

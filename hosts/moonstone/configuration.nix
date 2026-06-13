@@ -27,6 +27,13 @@
     pkgs.geary
   ];
 
+  # QT
+  qt = {
+    enable = true;
+    platformTheme = "gnome";
+    style = "adwaita-dark";
+  };
+
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.judaew = {
     isNormalUser = true;
