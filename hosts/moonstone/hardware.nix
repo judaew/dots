@@ -19,6 +19,16 @@
   # --- Networking (Wi-Fi/Bluetooth) ---
   # ------------------------------------
   hardware.bluetooth.enable = true;
+
+  hardware.bluetooth.settings = {
+    General = {
+      Name = "moonstone";
+      FastConnectable = "true";
+      Experimental = "true";
+      JustWorkRepairing = "always";
+    };
+  };
+
   networking.networkmanager.enable = true;
 
   # Use modern nft backend instead of iptables
