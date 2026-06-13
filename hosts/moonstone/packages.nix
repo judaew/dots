@@ -21,32 +21,6 @@
 
     # enable emacs-overlay
     inputs.emacs-overlay.overlays.default
-
-    # Fix openldap for bottles pkg
-    (final: prev: {
-      openldap = prev.openldap.overrideAttrs (old: {
-        doCheck = false;
-      });
-    })
-
-    # Fix for firefoxpwa
-    (final: prev: {
-      firefoxpwa-unwrapped = prev.firefoxpwa-unwrapped.overrideAttrs (old: {
-        postInstall =
-          (old.postInstall or "")
-          + ''
-        mkdir -p $out/lib/firefoxpwa
-          '';
-      });
-    })
-
-    # Fix for firefoxpwa (old)
-    # (final: prev: {
-    #   firefoxpwa = (import (builtins.fetchTarball {
-    #     url = "https://github.com/NixOS/nixpkgs/archive/refs/pull/525720/head.tar.gz";
-    #     sha256 = "sha256:106is7a2ajg6giz9rig7xzgp8ghywwnkmw07wc286g5x8qqc8xsq";
-    #   }) { system = prev.system; }).firefoxpwa;
-    # })
   ];
 
   # --- SERVICES ---
@@ -59,8 +33,8 @@
       src = pkgs.fetchFromGitHub {
         owner = "emacs-mirror";
         repo = "emacs";
-        rev = "2d915236dcb2147e95d068eba702f4d07efe9caf";
-        sha256 = "sha256-e85y8ouhPbM3metBsIAciQi0MRWq1pGrQPkrYcp2Lgs=";
+        rev = "19a7d4ce7c6b075f2ff5d98f3e8c5c0e8e4a61cd";
+        sha256 = "sha256-GBJjULYxy3AXJ7QNvzs/gz77OOLuoIjgtnC636yjEJY=";
       };
     });
   };
@@ -71,6 +45,12 @@
   # --- PROGRAMS ---
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
+
+
+  programs.nautilus-open-any-terminal = {
+    enable = true;
+    terminal = "ghostty";
+  };
 
   programs.gnupg.agent = {
     enable = true;
@@ -84,6 +64,8 @@
     autosuggestions.enable = true;
     syntaxHighlighting.enable = true;
   };
+
+  programs.nix-ld.enable = true;
 
   programs.git.enable = true;
   programs.git.lfs.enable = true;
@@ -306,6 +288,7 @@
     file
     menulibre
     ffmpegthumbnailer
+    appimage-run
 
     # If use see this: https://github.com/NixOS/nixpkgs/issues/338367#issuecomment-3759333790
     # wineWow64Packages.waylandFull
