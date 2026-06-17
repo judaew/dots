@@ -76,6 +76,9 @@
   };
 
   programs.nix-ld.enable = true;
+  # programs.nix-ld.libraries = with pkgs; [
+  #   gtk3
+  # ];
 
   programs.git.enable = true;
   programs.git.lfs.enable = true;
@@ -86,6 +89,11 @@
   };
   programs.direnv.enable = true;
   programs.java.enable = true;
+
+  # VirtualBox
+  virtualisation.virtualbox.host.enable = true;
+  virtualisation.virtualbox.host.enableExtensionPack = true;
+  users.extraGroups.vboxusers.members = [ "judaew" ];
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
@@ -100,6 +108,8 @@
     tree
     wl-clipboard
     usbutils
+    file
+    zenity
 
     # --- Editors ---
     # ---------------
@@ -114,6 +124,7 @@
     visidata
     lnav
     # junction # pops up automatically when you open a file or link in another app
+    ffmpegthumbnailer
 
     # Search & Inspection
     fd
@@ -208,13 +219,13 @@
 
     # --- Virtuaization & Container ---
     # ---------------------------------
-    virtualbox
     podman
     podman-compose
     pods
     lazydocker
     buildah
     fuse-overlayfs
+    bottles # wine bottles
 
     # --- Development Tools ---
     # -------------------------
@@ -245,7 +256,6 @@
     # --- Multimedia: Video/Audio/Graphics ---
     # ----------------------------------------
     # Video/Audio Players & Editors
-    # vlc
     ffmpeg-full
     handbrake
     shotcut
@@ -269,11 +279,21 @@
     libqalculate
     dialect      # translation app
     gradia       # make screenshots ready for the world
-    # newsflash    # modern feed reader
 
     # --- System Monitoring & Info ---
     # --------------------------------
     htop
+    dconf-editor
+
+    # --- Desktop Environment ---
+    # ---------------------------
+    # Nix compatibility
+    appimage-run
+    steam-run
+
+    # Theming & Menu
+    bibata-cursors
+    menulibre
 
     # --- Backups ---
     # ---------------
@@ -283,30 +303,15 @@
     # --- Security ---
     # ----------------
     (pass.withExtensions (extensions: [
-    extensions.pass-otp ]))
+      extensions.pass-otp ]))
+    seahorse
 
     # --- Communication ---
     # ---------------------
     telegram-desktop
 
-    # --- Misc / Unsorted ---
-    # -----------------------
-    # none
-    seahorse
-    bibata-cursors
-    dconf-editor
-    file
-    menulibre
-    ffmpegthumbnailer
-    appimage-run
-
-    # If use see this: https://github.com/NixOS/nixpkgs/issues/338367#issuecomment-3759333790
-    # wineWow64Packages.waylandFull
-    # winetricks
-    bottles
-
-    # --- TODOs ---
-    # -------------
+    # --- Misc / Unsorted / Todo ---
+    # ------------------------------
     # kanata
     # rustdesk
     # kleopatra
