@@ -27,21 +27,16 @@
 
   mkNixOS = hostname: system: nixpkgs.lib.nixosSystem {
     inherit system;
-    specialArgs = { inherit inputs; inherit hostname; };
-    modules = [ ./hosts/${hostname}/configuration.nix ];
+    specialArgs = {
+      inherit inputs hostname;
+      unstable = inputs.nixpkgs-unstable;
+    };
+    modules = [
+      ./hosts/${hostname}/configuration.nix
+    ];
   };
+
   in {
     nixosConfigurations = nixpkgs.lib.mapAttrs mkNixOS hosts;
-
-  # in {
-  #   nixosConfigurations.moonstone = nixpkgs.lib.nixosSystem {
-  #     inherit system;
-  #     specialArgs = { inherit inputs; };
-
-  #     modules = [
-  #       ./configuration.nix
-  #       ./packages.nix
-  #     ];
-  #   };
   };
 }

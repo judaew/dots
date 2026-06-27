@@ -9,16 +9,6 @@
   };
 
   nixpkgs.overlays = [
-    # nixpkgs-unstable prefix
-    (final: prev: {
-      unstable = import inputs.nixpkgs-unstable {
-        inherit (prev) system;
-        config = prev.config // {
-          allowUnfree = true;
-        };
-      };
-    })
-
     # enable emacs-overlay
     inputs.emacs-overlay.overlays.default
   ];
