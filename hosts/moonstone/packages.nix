@@ -54,13 +54,11 @@
 
   programs.gnupg.agent = {
     enable = true;
-    enableSSHSupport = true;
+    # enableSSHSupport = true;
   };
 
   programs.zsh = {
     enable = true;
-    # TODO: research
-    # enableBashCompletion = true;
     autosuggestions.enable = true;
     syntaxHighlighting.enable = true;
   };
@@ -70,20 +68,25 @@
   #   gtk3
   # ];
 
-  programs.git.enable = true;
-  programs.git.lfs.enable = true;
+  programs.git = {
+    enable = true;
+    lfs.enable = true;
+  };
   programs.firefox = {
     enable = true;
-    package = pkgs.firefox;
     nativeMessagingHosts.packages = lib.mkAfter [ pkgs.firefoxpwa ];
   };
   programs.direnv.enable = true;
   programs.java.enable = true;
 
-  # VirtualBox
-  virtualisation.virtualbox.host.enable = true;
-  virtualisation.virtualbox.host.enableExtensionPack = true;
-  users.extraGroups.vboxusers.members = [ "judaew" ];
+  # Virtualization
+  # Virt-manager (see https://wiki.nixos.org/wiki/Virt-manager)
+  # virtualisation.libvirtd.enable = true;
+  # programs.virt-manager.enable = true;
+  # users.users.judaew.extraGroups = [ "libvirtd" ];
+  #
+  # MicroVM
+  # See https://github.com/microvm-nix/microvm.nix
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).

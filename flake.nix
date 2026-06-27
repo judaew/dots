@@ -5,11 +5,6 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    # home-manager = {
-    #   url = "github:nix-community/home-manager";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
-
     emacs-overlay = {
       url = "github:nix-community/emacs-overlay";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -22,7 +17,7 @@
   let
     hosts = {
       moonstone = "x86_64-linux";
-      olivine = "x86_64-darwin";
+      # olivine = "x86_64-darwin";
     };
 
   mkNixOS = hostname: system: nixpkgs.lib.nixosSystem {
