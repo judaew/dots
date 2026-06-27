@@ -23,8 +23,8 @@
       src = pkgs.fetchFromGitHub {
         owner = "emacs-mirror";
         repo = "emacs";
-        rev = "19a7d4ce7c6b075f2ff5d98f3e8c5c0e8e4a61cd";
-        sha256 = "sha256-GBJjULYxy3AXJ7QNvzs/gz77OOLuoIjgtnC636yjEJY=";
+        rev = "13814795727e1ca23db6b70b83b459bbfbaa5579";
+        sha256 = "sha256-mXR/iHOn4rm2X2Np1llujaOKkAYOFUf4uCYzesUPLEg=";
       };
     });
   };
@@ -88,33 +88,30 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
-    # --- Core System & Shell Utilities ---
-    # -------------------------------------
-    # Shell Utilities
+    # --- Shell Utilities ---
     bash # for compatibility with scripts
     chezmoi
     nix-tree
     pwgen
     tree
     wl-clipboard
-    usbutils
     file
     zenity
+    gphoto2
 
     # --- Editors ---
-    # ---------------
+    # emacs
+    emacsPackages.jinx
+    emacsPackages.vterm
     mg
 
     # --- File Management & Archives ---
-    # ----------------------------------
     # Management & Navigation
     lf
     ncdu
     dua
     visidata
     lnav
-    # junction # pops up automatically when you open a file or link in another app
-    ffmpegthumbnailer
 
     # Search & Inspection
     fd
@@ -123,10 +120,7 @@
     fzf
     mcfly
     exiftool
-
-    # Sync
-    rsync
-    rclone
+    jq
 
     # Archives
     file-roller
@@ -136,16 +130,13 @@
     lrzip
 
     # File Systems Tools
-    btrfs-progs
     ntfs3g
     exfatprogs
     dosfstools
 
     # --- Spell checking ---
-    # ----------------------
     aspell
     hunspell
-    emacsPackages.jinx
     # Dicts
     aspellDicts.en
     aspellDicts.uk
@@ -155,7 +146,9 @@
     hunspellDicts.ru-ru
 
     # --- Development: Toolchains & Languages ---
-    # -------------------------------------------
+    # Build tools
+    ninja
+
     # Rust
     rustup
     rust-analyzer
@@ -166,19 +159,6 @@
     gopls
     delve
     golangci-lint
-
-    # C/C++ & LLVM
-    llvmPackages_22.clang
-    llvmPackages_22.clang-tools
-    llvmPackages_22.lld
-    llvmPackages_22.bintools
-    llvmPackages_22.libcxx
-    llvmPackages_22.lldb
-    lldb_22
-    mold
-    gnumake
-    cmake
-    ninja
 
     # Python
     python315
@@ -191,15 +171,15 @@
     bash-language-server
     lua-language-server
     dockerfile-language-server
-    efm-langserver
     editorconfig-checker
-    # luajitPackages.luacheck
 
     # Other tools
     pkg-config
+    universal-ctags
+    ghq
+    dbeaver-bin
 
     # --- Verscion Control (Git) ---
-    # ------------------------------
     # git and git-lfs enabled by programs.git{,-lfs}
     lazygit
     tig
@@ -208,7 +188,6 @@
     sublime-merge
 
     # --- Virtuaization & Container ---
-    # ---------------------------------
     podman
     podman-compose
     pods
@@ -217,36 +196,24 @@
     fuse-overlayfs
     bottles # wine bottles
 
-    # --- Development Tools ---
-    # -------------------------
-    jq
-    universal-ctags
-    android-tools
-    ghq
-    dbeaver-bin
-
     # --- Network & Web Tools ---
-    # ---------------------------
     bind
     charles
     firefoxpwa
     maestral
     maestral-gui
     fragments    # bittorrent client
-    miniserve
     warp         # fast and secure file transfer (Magic Wormhole protocol)
 
     # --- Terminals ---
-    # -----------------
     ghostty
     tmux
     tmuxp
     hellwal
 
     # --- Multimedia: Video/Audio/Graphics ---
-    # ----------------------------------------
     # Video/Audio Players & Editors
-    ffmpeg-full
+    ffmpeg
     handbrake
     shotcut
     crosspipe
@@ -257,18 +224,19 @@
     darktable
     gimp
     eyedropper # color picker
-    switcheroo # converting images between different formats
-    curtail    # simple image compressor
 
     # --- Office & Productivity ---
-    # -----------------------------
-    freeoffice
+    # freeoffice
     zotero
-    poedit
+    # poedit
     pandoc
     libqalculate
-    dialect      # translation app
     gradia       # make screenshots ready for the world
+
+    # Thumbnailers for Nautiles
+    ffmpegthumbnailer
+    nufraw
+    nufraw-thumbnailer
 
     # --- System Monitoring & Info ---
     # --------------------------------
@@ -276,7 +244,6 @@
     dconf-editor
 
     # --- Desktop Environment ---
-    # ---------------------------
     # Nix compatibility
     appimage-run
     steam-run
@@ -286,22 +253,19 @@
     menulibre
 
     # --- Backups ---
-    # ---------------
     borgbackup
     pika-backup # simple backups based on borg
 
     # --- Security ---
-    # ----------------
     (pass.withExtensions (extensions: [
       extensions.pass-otp ]))
     seahorse
 
     # --- Communication ---
-    # ---------------------
     telegram-desktop
+    # simplex-chat-desktop
 
-    # --- Misc / Unsorted / Todo ---
-    # ------------------------------
+    # --- Unsorted / Todo ---
     # kanata
     # rustdesk
     # kleopatra
