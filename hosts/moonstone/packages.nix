@@ -230,6 +230,7 @@
 
     # --- Office & Productivity ---
     # freeoffice
+    # libreoffice
     zotero
     # poedit
     pandoc
