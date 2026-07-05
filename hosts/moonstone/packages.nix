@@ -18,15 +18,40 @@
   services.emacs = {
     enable = true;
     defaultEditor = true;
-    # package = pkgs.emacs-git-pgtk;
-    package = pkgs.emacs-git-pgtk.overrideAttrs (old: {
-      src = pkgs.fetchFromGitHub {
-        owner = "emacs-mirror";
-        repo = "emacs";
-        rev = "13814795727e1ca23db6b70b83b459bbfbaa5579";
-        sha256 = "sha256-mXR/iHOn4rm2X2Np1llujaOKkAYOFUf4uCYzesUPLEg=";
-      };
-    });
+    package = (pkgs.emacsPackagesFor pkgs.emacs-git-pgtk).emacsWithPackages (epkgs: [
+      (epkgs.treesit-grammars.with-grammars (grammars: with grammars; [
+        tree-sitter-bash
+        tree-sitter-c
+        tree-sitter-c-sharp
+        tree-sitter-cmake
+        tree-sitter-cpp
+        tree-sitter-css
+        tree-sitter-dockerfile
+        tree-sitter-elixir
+        tree-sitter-go
+        tree-sitter-gomod
+        tree-sitter-gowork
+        tree-sitter-heex
+        tree-sitter-html
+        tree-sitter-java
+        tree-sitter-javascript
+        tree-sitter-json
+        tree-sitter-lua
+        tree-sitter-markdown
+        tree-sitter-markdown-inline
+        tree-sitter-nix
+        tree-sitter-php
+        tree-sitter-python
+        tree-sitter-ruby
+        tree-sitter-rust
+        tree-sitter-toml
+        tree-sitter-tsx
+        tree-sitter-typescript
+        tree-sitter-yaml
+      ]))
+      epkgs.jinx
+      epkgs.vterm
+    ]);
   };
 
   # Enable the OpenSSH daemon.
@@ -103,9 +128,6 @@
     gphoto2
 
     # --- Editors ---
-    # emacs
-    emacsPackages.jinx
-    emacsPackages.vterm
     mg
 
     # --- File Management & Archives ---
