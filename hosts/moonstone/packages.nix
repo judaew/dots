@@ -35,6 +35,7 @@
         tree-sitter-html
         tree-sitter-java
         tree-sitter-javascript
+        tree-sitter-jsdoc
         tree-sitter-json
         tree-sitter-lua
         tree-sitter-markdown
@@ -289,7 +290,7 @@
 
     # --- Communication ---
     telegram-desktop
-    # simplex-chat-desktop
+    simplex-chat-desktop
 
     # --- Unsorted / Todo ---
     # kanata
