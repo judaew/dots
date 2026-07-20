@@ -51,6 +51,7 @@
         tree-sitter-yaml
       ]))
       epkgs.jinx
+      epkgs.ghostel
       epkgs.vterm
     ]);
   };
