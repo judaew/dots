@@ -10,32 +10,65 @@
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
 
+    darwin = {
+      url = "github:LnL7/nix-darwin";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # TODO: nixpak/nixpkak, numtide/llm-agents.nix
   };
 
   outputs = inputs @ { self, nixpkgs, ... }:
   let
     hosts = {
-      moonstone = "x86_64-linux";
-      # olivine = "x86_64-darwin";
+      moonstone = {
+        system = "x86_64-linux";
+        type = "nixos";
+      };
+      olivine = {
+        system = "x86_64-darwin";
+        type = "darwin";
+      };
     };
 
-  unstablePkgs = import inputs.nixpkgs-unstable {
-      system = "x86_64-linux";
-  };
+    mkHost = hostname: host:
+    let
+      unstable = import inputs.nixpkgs-unstable {
+        inherit (host) system;
+      };
+    in
+    if host.type == "nixos" then
+      nixpkgs.lib.nixosSystem {
+        inherit (host) system;
+        specialArgs = {
+          inherit inputs hostname unstable;
+        };
+        modules = [
+          ./hosts/${hostname}/configuration.nix
+        ];
+      }
+    else
+      inputs.darwin.lib.darwinSystem {
+        inherit (host) system;
+        specialArgs = {
+          inherit inputs hostname unstable;
+        };
+        modules = [
+          ./hosts/${hostname}/configuration.nix
+        ];
+      };
 
-  mkNixOS = hostname: system: nixpkgs.lib.nixosSystem {
-    inherit system;
-    specialArgs = {
-      inherit inputs hostname;
-      unstable = unstablePkgs;
-    };
-    modules = [
-      ./hosts/${hostname}/configuration.nix
-    ];
-  };
-
+    configs = nixpkgs.lib.mapAttrs (hostname: host: {
+      type = host.type;
+      value = mkHost hostname host;
+    }) hosts;
   in {
-    nixosConfigurations = nixpkgs.lib.mapAttrs mkNixOS hosts;
+    nixosConfigurations =
+      nixpkgs.lib.mapAttrs (_: v: v.value)
+        (nixpkgs.lib.filterAttrs (_: v: v.type == "nixos") configs);
+
+    darwinConfigurations =
+      nixpkgs.lib.mapAttrs (_: v: v.value)
+        (nixpkgs.lib.filterAttrs (_: v: v.type == "darwin") configs);
   };
 }
