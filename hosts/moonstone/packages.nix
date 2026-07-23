@@ -1,4 +1,4 @@
-{ lib, pkgs, inputs, ... }:
+{ lib, pkgs, unstable, inputs, ... }:
 
 {
   nixpkgs.config = {
@@ -8,17 +8,17 @@
     joypixels.acceptLicense = true;
   };
 
-  nixpkgs.overlays = [
-    # enable emacs-overlay
-    inputs.emacs-overlay.overlays.default
-  ];
+  # nixpkgs.overlays = [
+  #   # enable emacs-overlay
+  #   inputs.emacs-overlay.overlays.default
+  # ];
 
   # --- SERVICES ---
 
   services.emacs = {
     enable = true;
     defaultEditor = true;
-    package = (pkgs.emacsPackagesFor pkgs.emacs-git-pgtk).emacsWithPackages (epkgs: [
+    package = (unstable.emacsPackagesFor unstable.emacs31-pgtk).emacsWithPackages (epkgs: [
       (epkgs.treesit-grammars.with-grammars (grammars: with grammars; [
         tree-sitter-bash
         tree-sitter-c

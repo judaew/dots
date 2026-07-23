@@ -5,10 +5,10 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    emacs-overlay = {
-      url = "github:nix-community/emacs-overlay";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # emacs-overlay = {
+    #   url = "github:nix-community/emacs-overlay";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     # TODO: nixpak/nixpkak, numtide/llm-agents.nix
   };
@@ -20,11 +20,15 @@
       # olivine = "x86_64-darwin";
     };
 
+  unstablePkgs = import inputs.nixpkgs-unstable {
+      system = "x86_64-linux";
+  };
+
   mkNixOS = hostname: system: nixpkgs.lib.nixosSystem {
     inherit system;
     specialArgs = {
       inherit inputs hostname;
-      unstable = inputs.nixpkgs-unstable;
+      unstable = unstablePkgs;
     };
     modules = [
       ./hosts/${hostname}/configuration.nix
