@@ -11,6 +11,7 @@
   };
 
   services.xserver.videoDrivers = [ "nvidia" ];
+  environment.variables.LIBVA_DRIVER_NAME = "nvidia";
 
   # --- CPU (Intel) ---
   # -------------------
