@@ -103,6 +103,9 @@
     enable = true;
     nativeMessagingHosts.packages = lib.mkAfter [ pkgs.firefoxpwa ];
   };
+  programs.chromium = {
+    enable = true;
+  };
   programs.direnv.enable = true;
   programs.java.enable = true;
 
@@ -224,6 +227,16 @@
     bottles # wine bottles
 
     # --- Network & Web Tools ---
+    # chromium
+    (google-chrome.override {
+      commandLineArgs = [
+        "--enable-features=AcceleratedVideoDecodeLinuxGL,VaapiOnNvidiaGPUs"
+        "--ignore-gpu-blocklist"
+        "--use-gl=angle"
+        "--use-angle=gl"
+        "--enable-zero-copy"
+      ];
+    })
     bind
     charles
     firefoxpwa
