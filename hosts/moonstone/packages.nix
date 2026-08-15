@@ -1,4 +1,4 @@
-{ lib, pkgs, unstable, inputs, ... }:
+{ lib, pkgs, unstable, ... }:
 
 {
   nixpkgs.config = {
@@ -165,15 +165,8 @@
     dosfstools
 
     # --- Spell checking ---
-    aspell
-    hunspell
-    # Dicts
-    aspellDicts.en
-    aspellDicts.uk
-    aspellDicts.ru
-    hunspellDicts.en-us
-    hunspellDicts.uk-ua
-    hunspellDicts.ru-ru
+    (aspellWithDicts (dicts: with dicts; [en uk ru]))
+    (hunspell.withDicts (dicts: with hunspellDicts; [en-us uk-ua ru-ru]))
 
     # --- Development: Toolchains & Languages ---
     # Build tools
@@ -239,7 +232,6 @@
     })
     bind
     charles
-    firefoxpwa
     maestral
     maestral-gui
     fragments    # bittorrent client
