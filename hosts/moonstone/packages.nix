@@ -52,7 +52,6 @@
       ]))
       epkgs.jinx
       epkgs.ghostel
-      epkgs.vterm
     ]);
   };
 
@@ -165,6 +164,7 @@
     dosfstools
 
     # --- Spell checking ---
+    enchant
     (aspellWithDicts (dicts: with dicts; [en uk ru]))
     (hunspell.withDicts (dicts: with hunspellDicts; [en-us uk-ua ru-ru]))
 
@@ -180,6 +180,7 @@
     # Go
     go
     gopls
+    gotools
     delve
     golangci-lint
 
@@ -296,9 +297,9 @@
 
     # --- Communication ---
     telegram-desktop
-    simplex-chat-desktop
 
     # --- Unsorted / Todo ---
+    zed-editor
     # kanata
     # rustdesk
     # kleopatra
