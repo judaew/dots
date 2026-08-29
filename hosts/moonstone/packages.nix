@@ -133,6 +133,7 @@
 
     # --- Editors ---
     mg
+    zed-editor
 
     # --- File Management & Archives ---
     # Management & Navigation
@@ -171,6 +172,10 @@
     # --- Development: Toolchains & Languages ---
     # Build tools
     ninja
+
+    # C/C++
+    gcc
+    gnumake
 
     # Rust
     rustup
@@ -299,7 +304,6 @@
     telegram-desktop
 
     # --- Unsorted / Todo ---
-    zed-editor
     # kanata
     # rustdesk
     # kleopatra
