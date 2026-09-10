@@ -123,24 +123,20 @@
     # --- Shell Utilities ---
     bash # for compatibility with scripts
     chezmoi
-    nix-tree
     pwgen
     tree
     wl-clipboard
     file
-    zenity
     gphoto2
 
     # --- Editors ---
     mg
-    zed-editor
 
     # --- File Management & Archives ---
     # Management & Navigation
     lf
     ncdu
-    dua
-    visidata
+    # visidata
     lnav
 
     # Search & Inspection
@@ -154,10 +150,9 @@
 
     # Archives
     file-roller
-    p7zip
+    _7zz
     unrar
     unzip
-    lrzip
 
     # File Systems Tools
     ntfs3g
@@ -165,7 +160,6 @@
     dosfstools
 
     # --- Spell checking ---
-    enchant
     (aspellWithDicts (dicts: with dicts; [en uk ru]))
     (hunspell.withDicts (dicts: with hunspellDicts; [en-us uk-ua ru-ru]))
 
@@ -180,7 +174,6 @@
     # Rust
     rustup
     rust-analyzer
-    jetbrains.rust-rover
 
     # Go
     go
@@ -190,7 +183,7 @@
     golangci-lint
 
     # Python
-    python315
+    python314
     uv
     pyright
 
@@ -219,10 +212,9 @@
     # --- Virtuaization & Container ---
     podman
     podman-compose
-    pods
-    lazydocker
-    buildah
-    fuse-overlayfs
+    podman-tui
+    # pods
+    # buildah
     bottles # wine bottles
 
     # --- Network & Web Tools ---
@@ -246,15 +238,10 @@
     # --- Terminals ---
     ghostty
     tmux
-    tmuxp
-    hellwal
 
     # --- Multimedia: Video/Audio/Graphics ---
     # Video/Audio Players & Editors
     ffmpeg
-    handbrake
-    shotcut
-    crosspipe
     yt-dlp
     spotify
 
@@ -270,12 +257,23 @@
     # poedit
     pandoc
     libqalculate
-    gradia       # make screenshots ready for the world
 
     # Thumbnailers for Nautiles
     ffmpegthumbnailer
-    nufraw
-    nufraw-thumbnailer
+    # Enable RAW (Camera) Image Thumbnails
+    # See https://wiki.nixos.org/wiki/Thumbnails#Enable_RAW_(Camera)_Image_Thumbnails
+    gdk-pixbuf
+    # Allow gdk-pixbuf to thumbnail RAW photos by extracting the embedded jpeg
+    (pkgs.writeTextFile {
+      name = "raw-embedded-jpeg-thumbnailer";
+      destination = "/share/thumbnailers/raw-embedded-jpeg.thumbnailer";
+      text = ''
+        [Thumbnailer Entry]
+        TryExec=gdk-pixbuf-thumbnailer
+        Exec=gdk-pixbuf-thumbnailer -s %s %u %o
+        MimeType=image/x-canon-crw;image/x-canon-cr2;image/x-canon-cr3;image/x-adobe-dng;image/x-dng;image/x-nef;image/x-nikon-nef
+      '';
+    })
 
     # --- System Monitoring & Info ---
     # --------------------------------
