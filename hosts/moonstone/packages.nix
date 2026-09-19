@@ -1,5 +1,9 @@
-{ lib, pkgs, unstable, ... }:
+{ lib, pkgs, unstable, inputs, ... }:
 
+let
+  emacsTreesit = inputs.emacs-treesit-grammars.lib;
+  epkgs = unstable.emacsPackagesFor unstable.emacs-pgtk;
+in
 {
   nixpkgs.config = {
     allowUnfree = true;
@@ -18,38 +22,12 @@
   services.emacs = {
     enable = true;
     defaultEditor = true;
-    package = (unstable.emacsPackagesFor unstable.emacs31-pgtk).emacsWithPackages (epkgs: [
-      (epkgs.treesit-grammars.with-grammars (grammars: with grammars; [
-        tree-sitter-bash
-        tree-sitter-c
-        tree-sitter-c-sharp
-        tree-sitter-cmake
-        tree-sitter-cpp
-        tree-sitter-css
-        tree-sitter-dockerfile
-        tree-sitter-elixir
-        tree-sitter-go
-        tree-sitter-gomod
-        tree-sitter-gowork
-        tree-sitter-heex
-        tree-sitter-html
-        tree-sitter-java
-        tree-sitter-javascript
-        tree-sitter-jsdoc
-        tree-sitter-json
-        tree-sitter-lua
-        tree-sitter-markdown
-        tree-sitter-markdown-inline
-        tree-sitter-nix
-        tree-sitter-php
-        tree-sitter-python
-        tree-sitter-ruby
-        tree-sitter-rust
-        tree-sitter-toml
-        tree-sitter-tsx
-        tree-sitter-typescript
-        tree-sitter-yaml
-      ]))
+    package = epkgs.emacsWithPackages (e: [
+      (emacsTreesit.withGrammars {
+        pkgs = unstable;
+        epkgs = e;
+        languages = emacsTreesit.languages ++ [ "tree-sitter-nix" ];
+      })
       epkgs.jinx
       epkgs.ghostel
       (epkgs.callPackage ../../pkgs/applications/editors/emacs/elisp-packages/manual-packages/custom-css/package.nix {})

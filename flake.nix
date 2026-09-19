@@ -10,6 +10,11 @@
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
 
+    emacs-treesit-grammars = {
+      url = "github:judaew/emacs-treesit-grammars";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
     darwin = {
       url = "github:LnL7/nix-darwin";
       inputs.nixpkgs.follows = "nixpkgs";
