@@ -182,7 +182,6 @@ in
 
     # --- Verscion Control (Git) ---
     # git and git-lfs enabled by programs.git{,-lfs}
-    lazygit
     tig
     hub
     delta
@@ -200,7 +199,7 @@ in
     # chromium
     (google-chrome.override {
       commandLineArgs = [
-        "--enable-features=AcceleratedVideoDecodeLinuxGL,VaapiOnNvidiaGPUs"
+        "--enable-features=AcceleratedVideoDecodeLinuxGL,AcceleratedVideoDecodeLinuxZeroCopyGL,VaapiOnNvidiaGPUs"
         "--ignore-gpu-blocklist"
         "--use-gl=angle"
         "--use-angle=gl"
