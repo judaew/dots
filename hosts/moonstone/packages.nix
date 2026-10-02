@@ -278,6 +278,7 @@ in
 
     # --- Communication ---
     telegram-desktop
+    (pkgs.callPackage ../../pkgs/by-name/si/simplex-chat/package.nix {})
 
     # --- Unsorted / Todo ---
     # (pkgs.callPackage ../<path>/package.nix {})
