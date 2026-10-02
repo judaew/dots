@@ -1,4 +1,4 @@
-{ lib, pkgs, unstable, inputs, ... }:
+{ pkgs, unstable, inputs, ... }:
 
 let
   emacsTreesit = inputs.emacs-treesit-grammars.lib;
@@ -68,7 +68,7 @@ in
     syntaxHighlighting.enable = true;
   };
 
-  programs.nix-ld.enable = true;
+  # programs.nix-ld.enable = true;
   # programs.nix-ld.libraries = with pkgs; [
   #   gtk3
   # ];
@@ -77,13 +77,7 @@ in
     enable = true;
     lfs.enable = true;
   };
-  programs.firefox = {
-    enable = true;
-    nativeMessagingHosts.packages = lib.mkAfter [ pkgs.firefoxpwa ];
-  };
-  programs.chromium = {
-    enable = true;
-  };
+  programs.firefox.enable = true;
   programs.direnv.enable = true;
   programs.java.enable = true;
 
@@ -106,16 +100,14 @@ in
     tree
     wl-clipboard
     file
-    gphoto2
 
     # --- Editors ---
-    mg
+    zile
 
     # --- File Management & Archives ---
     # Management & Navigation
     lf
     ncdu
-    # visidata
     lnav
 
     # Search & Inspection
@@ -126,6 +118,7 @@ in
     mcfly
     exiftool
     jq
+    visidata
 
     # Archives
     file-roller
@@ -143,16 +136,13 @@ in
     (hunspell.withDicts (dicts: with hunspellDicts; [en-us uk-ua ru-ru]))
 
     # --- Development: Toolchains & Languages ---
-    # Build tools
-    ninja
-
     # C/C++
     gcc
     gnumake
 
     # Rust
-    rustup
-    rust-analyzer
+    # rustup
+    # rust-analyzer
 
     # Go
     go
@@ -184,7 +174,6 @@ in
     # git and git-lfs enabled by programs.git{,-lfs}
     tig
     hub
-    delta
     sublime-merge
 
     # --- Virtuaization & Container ---
@@ -196,16 +185,6 @@ in
     bottles # wine bottles
 
     # --- Network & Web Tools ---
-    # chromium
-    (google-chrome.override {
-      commandLineArgs = [
-        "--enable-features=AcceleratedVideoDecodeLinuxGL,AcceleratedVideoDecodeLinuxZeroCopyGL,VaapiOnNvidiaGPUs"
-        "--ignore-gpu-blocklist"
-        "--use-gl=angle"
-        "--use-angle=gl"
-        "--enable-zero-copy"
-      ];
-    })
     bind
     charles
     maestral
@@ -260,8 +239,8 @@ in
 
     # --- Desktop Environment ---
     # Nix compatibility
-    appimage-run
-    steam-run
+    # appimage-run
+    # steam-run
 
     # Theming & Menu
     bibata-cursors
@@ -282,7 +261,6 @@ in
 
     # --- Unsorted / Todo ---
     # (pkgs.callPackage ../<path>/package.nix {})
-    # kanata
     # rustdesk
     # kleopatra
   ];
