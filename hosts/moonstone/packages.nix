@@ -77,7 +77,10 @@ in
     enable = true;
     lfs.enable = true;
   };
-  programs.firefox.enable = true;
+  programs.firefox = {
+    enable = true;
+    package = unstable.firefox;
+  };
   programs.direnv.enable = true;
   programs.java.enable = true;
 
@@ -263,6 +266,7 @@ in
     # (pkgs.callPackage ../<path>/package.nix {})
     # rustdesk
     # kleopatra
+    # jmeter
   ];
 
   fonts.packages = with pkgs; [
