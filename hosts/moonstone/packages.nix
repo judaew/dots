@@ -19,6 +19,12 @@ in
 
   # --- SERVICES ---
 
+  services.earlyoom = {
+    enable = true;
+    freeMemThreshold = 5;
+    freeSwapThreshold = 10;
+  };
+
   services.emacs = {
     enable = true;
     defaultEditor = true;
