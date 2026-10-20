@@ -186,6 +186,8 @@ in
     sublime-merge
 
     # --- Virtuaization & Container ---
+    quickemu
+    quickgui
     podman
     podman-compose
     podman-tui
