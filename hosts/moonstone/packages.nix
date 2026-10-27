@@ -275,6 +275,9 @@ in
     # rustdesk
     # kleopatra
     # jmeter
+    pinentry-curses
+    pinentry-emacs
+    pinentry-gnome3
   ];
 
   fonts.packages = with pkgs; [
