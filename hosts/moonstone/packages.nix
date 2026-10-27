@@ -115,7 +115,7 @@ in
 
     # --- File Management & Archives ---
     # Management & Navigation
-    lf
+    yazi
     ncdu
     lnav
 
@@ -200,7 +200,7 @@ in
     charles
     maestral
     maestral-gui
-    fragments    # bittorrent client
+    transmission_4-gtk
     warp         # fast and secure file transfer (Magic Wormhole protocol)
 
     # --- Terminals ---
