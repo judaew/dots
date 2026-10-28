@@ -278,6 +278,7 @@ in
     pinentry-curses
     pinentry-emacs
     pinentry-gnome3
+    miniserve
   ];
 
   fonts.packages = with pkgs; [
