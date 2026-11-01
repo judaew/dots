@@ -32,8 +32,9 @@ melpaBuild {
   '';
 
   meta = {
-    homepage = "https://github.com/florommel/custom-css";
     description = "Style Emacs's GTK widgets with custom CSS";
-    license = lib.licenses.gpl3 ;
+    homepage = "https://github.com/florommel/custom-css";
+    platforms = lib.platforms.linux;
+    license = lib.licenses.gpl3Only;
   };
 }

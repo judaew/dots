@@ -179,10 +179,13 @@ in
     ghq
     dbeaver-bin
 
+    # Nix tools
+    nix-output-monitor
+
     # --- Verscion Control (Git) ---
     # git and git-lfs enabled by programs.git{,-lfs}
     tig
-    hub
+    gh
     sublime-merge
 
     # --- Virtuaization & Container ---
@@ -202,6 +205,7 @@ in
     maestral-gui
     transmission_4-gtk
     warp         # fast and secure file transfer (Magic Wormhole protocol)
+    miniserve
 
     # --- Terminals ---
     ghostty
@@ -216,11 +220,13 @@ in
     # Graphics
     darktable
     gimp
+    unstable.photocraft
+    unstable.lightcraft
     eyedropper # color picker
 
     # --- Office & Productivity ---
-    # freeoffice
-    # libreoffice
+    unstable.wordcraft
+    unstable.gridcraft
     zotero
     # poedit
     pandoc
@@ -265,6 +271,9 @@ in
     (pass.withExtensions (extensions: [
       extensions.pass-otp ]))
     seahorse
+    pinentry-curses
+    pinentry-emacs
+    pinentry-gnome3
 
     # --- Communication ---
     telegram-desktop
@@ -275,10 +284,6 @@ in
     # rustdesk
     # kleopatra
     # jmeter
-    pinentry-curses
-    pinentry-emacs
-    pinentry-gnome3
-    miniserve
   ];
 
   fonts.packages = with pkgs; [
