@@ -69,7 +69,7 @@
   # Enable CUPS to print documents.
   # services.printing.enable = true;
 
-  # Enable touchpad support (enabled default in most desktopManager).
+  # Enable touch-pad support (enabled default in most desktopManager).
   # services.libinput.enable = true;
 
   # --- Boot Loader ---
@@ -89,7 +89,7 @@
   # --------------
   # boot.kernelPackages = pkgs.linuxPackages_latest;
 
-  # --- Filesystem options ---
+  # --- File-system options ---
   fileSystems."/" = {
     options = [
       "noatime"
@@ -101,7 +101,7 @@
     interval = "weekly";
   };
 
-  # --- Virtualisation ---
+  # --- Virtualization ---
   # ----------------------
   # Virtualbox Guest
   # virtualisation.virtualbox.guest.enable = true;

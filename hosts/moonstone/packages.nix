@@ -20,7 +20,7 @@ in
 {
   nixpkgs.config = {
     allowUnfree = true;
-    # JoyPixels has 2 licenses (free aafgreement and NixOS appendix)
+    # JoyPixels has 2 licenses (free agreement and NixOS appendix)
     # and requires acceptance via var
     joypixels.acceptLicense = true;
   };
@@ -134,7 +134,7 @@ in
 
     # Search & Inspection
     fd
-    ripgrep # or ripgrep-all
+    ripgrep
     bat
     fzf
     mcfly
@@ -154,10 +154,9 @@ in
     dosfstools
 
     # --- Spell checking ---
-    # (aspellWithDicts (dicts: with dicts; [en uk ru]))
     (hunspell.withDicts (dicts: with hunspellDicts; [en_US-large uk_UA ru_RU]))
 
-    # --- Development: Toolchains & Languages ---
+    # --- Development: Tool-chains & Languages ---
     # C/C++
     gcc
     gnumake
@@ -195,13 +194,13 @@ in
     # Nix tools
     nix-output-monitor
 
-    # --- Verscion Control (Git) ---
+    # --- Version Control (Git) ---
     # git and git-lfs enabled by programs.git{,-lfs}
     tig
     gh
     sublime-merge
 
-    # --- Virtuaization & Container ---
+    # --- Virtualization & Container ---
     quickemu
     quickgui
     podman
@@ -245,7 +244,7 @@ in
     pandoc
     libqalculate
 
-    # Thumbnailers for Nautiles
+    # Thumbnails for Nautiles
     ffmpegthumbnailer
     # Enable RAW (Camera) Image Thumbnails
     # See https://wiki.nixos.org/wiki/Thumbnails#Enable_RAW_(Camera)_Image_Thumbnails
