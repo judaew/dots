@@ -3,6 +3,19 @@
 let
   emacsTreesit = inputs.emacs-treesit-grammars.lib;
   epkgs = unstable.emacsPackagesFor unstable.emacs-pgtk;
+
+  # TODO: add _nolat dictionary
+  # See https://github.com/brown-uk/dict_uk/issues/306
+  hunspellDicts = pkgs.hunspellDicts // {
+    uk_UA = pkgs.hunspellDicts.uk_UA.overrideAttrs (old: {
+      postPatch = (old.postPatch or "") + ''
+        sed -i '/^ICONV .* 0$/d' uk_UA.aff
+
+        iconv_count=$(grep -c '^ICONV ' uk_UA.aff)
+        sed -i "1s/^ICONV .*/ICONV $((iconv_count - 1))/" uk_UA.aff
+      '';
+    });
+  };
 in
 {
   nixpkgs.config = {
@@ -141,8 +154,8 @@ in
     dosfstools
 
     # --- Spell checking ---
-    (aspellWithDicts (dicts: with dicts; [en uk ru]))
-    (hunspell.withDicts (dicts: with hunspellDicts; [en-us uk-ua ru-ru]))
+    # (aspellWithDicts (dicts: with dicts; [en uk ru]))
+    (hunspell.withDicts (dicts: with hunspellDicts; [en_US-large uk_UA ru_RU]))
 
     # --- Development: Toolchains & Languages ---
     # C/C++
