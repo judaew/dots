@@ -49,7 +49,7 @@ in
       })
       epkgs.jinx
       epkgs.ghostel
-      (epkgs.callPackage ../../pkgs/applications/editors/emacs/elisp-packages/manual-packages/custom-css/package.nix {})
+      epkgs.custom-css
     ]);
   };
 
