@@ -45,12 +45,6 @@
   # Or disable the firewall altogether.
   # networking.firewall.enable = false;
 
-  # Cloudflare WARP
-  services.cloudflare-warp = {
-    enable = true;
-    package = pkgs.cloudflare-warp.override { headless = true; };
-  };
-
   # --- Audio ---
   # -------------
   security.rtkit.enable = true;
