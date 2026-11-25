@@ -51,7 +51,6 @@
   services.pipewire = {
     enable = true;
     alsa.enable = true;
-    jack.enable = true;
     pulse.enable = true;
   };
 
@@ -74,7 +73,6 @@
   boot.initrd.luks.devices = {
     crypted = {
       device = "/dev/disk/by-uuid/2203d7eb-d33a-47b4-bb2b-8dc323445ee0";
-      preLVM = true;
       allowDiscards = true;
     };
   };
