@@ -162,8 +162,8 @@ in
     gnumake
 
     # Rust
-    # rustup
-    # rust-analyzer
+    rustup
+    rust-analyzer
 
     # Go
     go
@@ -171,6 +171,9 @@ in
     gotools
     delve
     golangci-lint
+
+    # Zig
+    zig
 
     # Python
     python314
@@ -186,6 +189,7 @@ in
     editorconfig-checker
 
     # Other tools
+    android-tools
     pkg-config
     universal-ctags
     ghq
@@ -296,6 +300,8 @@ in
     # rustdesk
     # kleopatra
     # jmeter
+    unstable.opencode
+    unstable.opencode-desktop
   ];
 
   fonts.packages = with pkgs; [
