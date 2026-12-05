@@ -243,7 +243,7 @@ in
     # --- Office & Productivity ---
     unstable.wordcraft
     unstable.gridcraft
-    zotero
+    # zotero
     # poedit
     pandoc
     libqalculate
