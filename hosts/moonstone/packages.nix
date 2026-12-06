@@ -9,16 +9,18 @@
   #   gtk3
   # ];
 
-  programs.dconf.profiles.user.databases = [{
-    settings = {
-      "org/gnome/mutter" = {
-        experimental-features = [
-          "autoclose-xwayland" # automatically terminates Xwayland if all relevant X11 clients are gone
-          "kms-modifiers" # allocate scanout buffers using "explicit modifiers" if your graphics driver supports it. Uncomment if you want to test NVIDIA optimizations
-        ];
+  programs.dconf.profiles.user.databases = [
+    {
+      settings = {
+        "org/gnome/mutter" = {
+          experimental-features = [
+            "autoclose-xwayland" # automatically terminates Xwayland if all relevant X11 clients are gone
+            "kms-modifiers" # allocate scanout buffers using "explicit modifiers" if your graphics driver supports it. Uncomment if you want to test NVIDIA optimizations
+          ];
+        };
       };
-    };
-  }];
+    }
+  ];
 
   programs.zsh = {
     enable = true;
@@ -36,7 +38,6 @@
     enable = true;
     lfs.enable = true;
   };
-
 
   programs.nautilus-open-any-terminal = {
     enable = true;
@@ -108,7 +109,13 @@
     dosfstools
 
     # --- Spell checking ---
-    (hunspell.withDicts (dicts: with hunspellDicts; [en_US-large uk_UA ru_RU]))
+    (hunspell.withDicts (
+      dicts: with hunspellDicts; [
+        en_US-large
+        uk_UA
+        ru_RU
+      ]
+    ))
 
     # --- Development: Tool-chains & Languages ---
     # C/C++
@@ -174,7 +181,7 @@
     maestral
     maestral-gui
     transmission_4-gtk
-    warp         # fast and secure file transfer (Magic Wormhole protocol)
+    warp # fast and secure file transfer (Magic Wormhole protocol)
     miniserve
 
     # --- Terminals ---
@@ -239,7 +246,8 @@
 
     # --- Security ---
     (pass.withExtensions (extensions: [
-      extensions.pass-otp ]))
+      extensions.pass-otp
+    ]))
     seahorse
     pinentry-curses
     pinentry-emacs
@@ -247,7 +255,7 @@
 
     # --- Communication ---
     telegram-desktop
-    (pkgs.callPackage ../../pkgs/by-name/si/simplex-chat/package.nix {})
+    (pkgs.callPackage ../../pkgs/by-name/si/simplex-chat/package.nix { })
 
     # --- Unsorted / Todo ---
     # (pkgs.callPackage ../<path>/package.nix {})

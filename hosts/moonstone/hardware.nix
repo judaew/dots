@@ -20,7 +20,7 @@
       Name = "moonstone";
       FastConnectable = "true";
       Experimental = "true";
-      JustWorksRepairing="always";
+      JustWorksRepairing = "always";
     };
   };
 
