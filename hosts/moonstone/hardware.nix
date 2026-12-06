@@ -1,5 +1,3 @@
-{ pkgs, ... }:
-
 {
   # --- GPU (NVIDIA) ---
   # --------------------
@@ -12,10 +10,6 @@
 
   services.xserver.videoDrivers = [ "nvidia" ];
   environment.variables.LIBVA_DRIVER_NAME = "nvidia";
-
-  # --- CPU (Intel) ---
-  # -------------------
-  hardware.cpu.intel.updateMicrocode = true;
 
   # --- Networking (Wi-Fi/Bluetooth) ---
   # ------------------------------------
@@ -45,25 +39,10 @@
   # Or disable the firewall altogether.
   # networking.firewall.enable = false;
 
-  # --- Audio ---
-  # -------------
-  security.rtkit.enable = true;
-  services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    pulse.enable = true;
-  };
-
   # --- Other firmwares ---
   # -----------------------
   # Firmwares with a license allowing redistribution
   hardware.enableRedistributableFirmware = true;
-
-  # Enable CUPS to print documents.
-  # services.printing.enable = true;
-
-  # Enable touch-pad support (enabled default in most desktopManager).
-  # services.libinput.enable = true;
 
   # --- Boot Loader ---
   # -------------------
@@ -87,15 +66,4 @@
       "noatime"
     ];
   };
-
-  services.fstrim = {
-    enable = true;
-    interval = "weekly";
-  };
-
-  # --- Virtualization ---
-  # ----------------------
-  # Virtualbox Guest
-  # virtualisation.virtualbox.guest.enable = true;
-
 }

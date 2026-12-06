@@ -1,64 +1,13 @@
-{ pkgs, unstable, inputs, ... }:
+{ pkgs, unstable, ... }:
 
-let
-  emacsTreesit = inputs.emacs-treesit-grammars.lib;
-  epkgs = unstable.emacsPackagesFor unstable.emacs-pgtk;
-
-  # TODO: add _nolat dictionary
-  # See https://github.com/brown-uk/dict_uk/issues/306
-  hunspellDicts = pkgs.hunspellDicts // {
-    uk_UA = pkgs.hunspellDicts.uk_UA.overrideAttrs (old: {
-      postPatch = (old.postPatch or "") + ''
-        sed -i '/^ICONV .* 0$/d' uk_UA.aff
-
-        iconv_count=$(grep -c '^ICONV ' uk_UA.aff)
-        sed -i "1s/^ICONV .*/ICONV $((iconv_count - 1))/" uk_UA.aff
-      '';
-    });
-  };
-in
 {
-  nixpkgs.config = {
-    allowUnfree = true;
-    # JoyPixels has 2 licenses (free agreement and NixOS appendix)
-    # and requires acceptance via var
-    joypixels.acceptLicense = true;
-  };
-
-  # nixpkgs.overlays = [
-  #   # enable emacs-overlay
-  #   inputs.emacs-overlay.overlays.default
-  # ];
-
-  # --- SERVICES ---
-
-  services.earlyoom = {
-    enable = true;
-    freeMemThreshold = 5;
-    freeSwapThreshold = 10;
-  };
-
-  services.emacs = {
-    enable = true;
-    defaultEditor = true;
-    package = epkgs.emacsWithPackages (e: [
-      (emacsTreesit.withGrammars {
-        pkgs = unstable;
-        epkgs = e;
-        languages = emacsTreesit.languages ++ [ "tree-sitter-nix" ];
-      })
-      epkgs.jinx
-      epkgs.ghostel
-      epkgs.custom-css
-    ]);
-  };
-
-  # Enable the OpenSSH daemon.
-  # services.openssh.enable = true;
-
-  # --- PROGRAMS ---
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
+
+  # programs.nix-ld.enable = true;
+  # programs.nix-ld.libraries = with pkgs; [
+  #   gtk3
+  # ];
 
   programs.dconf.profiles.user.databases = [{
     settings = {
@@ -71,9 +20,11 @@ in
     };
   }];
 
-  programs.nautilus-open-any-terminal = {
+  programs.zsh = {
     enable = true;
-    terminal = "ghostty";
+    enableGlobalCompInit = false;
+    autosuggestions.enable = true;
+    syntaxHighlighting.enable = true;
   };
 
   programs.gnupg.agent = {
@@ -81,25 +32,22 @@ in
     # enableSSHSupport = true;
   };
 
-  programs.zsh = {
-    enable = true;
-    autosuggestions.enable = true;
-    syntaxHighlighting.enable = true;
-  };
-
-  # programs.nix-ld.enable = true;
-  # programs.nix-ld.libraries = with pkgs; [
-  #   gtk3
-  # ];
-
   programs.git = {
     enable = true;
     lfs.enable = true;
   };
+
+
+  programs.nautilus-open-any-terminal = {
+    enable = true;
+    terminal = "ghostty";
+  };
+
   programs.firefox = {
     enable = true;
     package = unstable.firefox;
   };
+
   programs.direnv.enable = true;
   programs.java.enable = true;
 
@@ -111,6 +59,12 @@ in
   #
   # MicroVM
   # See https://github.com/microvm-nix/microvm.nix
+
+  environment.gnome.excludePackages = [
+    pkgs.gnome-tour
+    pkgs.epiphany
+    pkgs.geary
+  ];
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
@@ -302,20 +256,5 @@ in
     # jmeter
     unstable.opencode
     unstable.opencode-desktop
-  ];
-
-  fonts.packages = with pkgs; [
-    dejavu_fonts
-    fira
-    jetbrains-mono
-    joypixels
-    roboto
-    victor-mono
-    iosevka
-    noto-fonts-lgc-plus
-
-    # Microsoft fonts
-    corefonts
-    vista-fonts
   ];
 }
