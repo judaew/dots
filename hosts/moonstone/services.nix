@@ -1,13 +1,9 @@
 { pkgs, ... }:
 
 {
-  # Display Manager and Desktop Environment
-  services.displayManager.gdm.enable = true;
-  services.desktopManager.gnome.enable = true;
-
-  services.gnome = {
-    core-developer-tools.enable = false;
-    games.enable = false;
+  services.fstrim = {
+    enable = true;
+    interval = "weekly";
   };
 
   services.earlyoom = {
@@ -16,10 +12,27 @@
     freeSwapThreshold = 10;
   };
 
+  # --- Audio ---
+  security.rtkit.enable = true;
+  services.pipewire = {
+    enable = true;
+    alsa.enable = true;
+    pulse.enable = true;
+  };
+
+  # --- Display Manager and Desktop Environment ---
+  services.displayManager.gdm.enable = true;
+  services.desktopManager.gnome.enable = true;
+
+  services.gnome = {
+    core-developer-tools.enable = false;
+    games.enable = false;
+  };
+
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
 
-  # raop (airplay) discovery support for pipewire
+  # RAOP (AirPlay) discovery support for pipewire
   services = {
     avahi.enable = true;
     pipewire = {
@@ -32,7 +45,7 @@
           "context.modules" = [
             {
               name = "libpipewire-module-zeroconf-discover";
-              args = {};
+              args = { };
             }
             {
               name = "libpipewire-module-raop-discover";
@@ -43,7 +56,7 @@
                       { "raop.ip" = "~^[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+$"; }
                     ];
                     actions = {
-                      "create-stream" = {};
+                      "create-stream" = { };
                     };
                   }
                 ];
