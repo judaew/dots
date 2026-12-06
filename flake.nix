@@ -1,14 +1,14 @@
 {
   description = "judaew's Nix configuration for NixOS";
 
-  nixConfig = {
-    extra-substituters = [
-      "https://nix-community.cachix.org"
-    ];
-    extra-trusted-public-keys = [
-      "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
-    ];
-  };
+  # nixConfig = {
+  #   extra-substituters = [
+  #     "https://nix-community.cachix.org"
+  #   ];
+  #   extra-trusted-public-keys = [
+  #     "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+  #   ];
+  # };
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
@@ -24,65 +24,53 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
-    darwin = {
-      url = "github:LnL7/nix-darwin";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     # TODO: nixpak/nixpkak, numtide/llm-agents.nix
   };
 
-  outputs = inputs @ { self, nixpkgs, ... }:
-  let
-    hosts = {
-      moonstone = {
-        system = "x86_64-linux";
-        type = "nixos";
-      };
-      olivine = {
-        system = "x86_64-darwin";
-        type = "darwin";
-      };
-    };
-
-    mkHost = hostname: host:
+  outputs =
+    inputs@{ self, nixpkgs, ... }:
     let
-      unstable = import inputs.nixpkgs-unstable {
-        inherit (host) system;
+      # nixpkgs package config — single source of truth,
+      # applied to system pkgs, unstable, and overlays.
+      nixpkgsConfig = {
+        allowUnfree = true;
+        joypixels.acceptLicense = true;
       };
+
+      nixpkgsOverlays = [
+      ];
+
+      hosts = {
+        moonstone.system = "x86_64-linux";
+      };
+
+      mkPkgs =
+        source: system:
+        import source {
+          inherit system;
+          config = nixpkgsConfig;
+          overlays = nixpkgsOverlays;
+        };
+
+      mkHost =
+        hostname: host:
+        nixpkgs.lib.nixosSystem {
+          inherit (host) system;
+          specialArgs = {
+            inherit inputs hostname;
+            unstable = mkPkgs inputs.nixpkgs-unstable host.system;
+          };
+          modules = [
+            ./hosts/${hostname}/configuration.nix
+            ({ ... }: {
+              nixpkgs.config = nixpkgsConfig;
+              nixpkgs.overlays = nixpkgsOverlays;
+            })
+          ];
+        };
     in
-    if host.type == "nixos" then
-      nixpkgs.lib.nixosSystem {
-        inherit (host) system;
-        specialArgs = {
-          inherit inputs hostname unstable;
-        };
-        modules = [
-          ./hosts/${hostname}/configuration.nix
-        ];
-      }
-    else
-      inputs.darwin.lib.darwinSystem {
-        inherit (host) system;
-        specialArgs = {
-          inherit inputs hostname unstable;
-        };
-        modules = [
-          ./hosts/${hostname}/configuration.nix
-        ];
-      };
-
-    configs = nixpkgs.lib.mapAttrs (hostname: host: {
-      type = host.type;
-      value = mkHost hostname host;
-    }) hosts;
-  in {
-    nixosConfigurations =
-      nixpkgs.lib.mapAttrs (_: v: v.value)
-        (nixpkgs.lib.filterAttrs (_: v: v.type == "nixos") configs);
-
-    darwinConfigurations =
-      nixpkgs.lib.mapAttrs (_: v: v.value)
-        (nixpkgs.lib.filterAttrs (_: v: v.type == "darwin") configs);
-  };
+    {
+      nixosConfigurations = nixpkgs.lib.mapAttrs mkHost hosts;
+      formatter.x86_64-linux = nixpkgs.legacyPackages.x86_64-linux.nixfmt-tree;
+    };
 }
