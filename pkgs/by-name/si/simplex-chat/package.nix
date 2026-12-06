@@ -44,12 +44,12 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "";
-    homepage = "";
-    changelog = "";
-    license = "";
+    homepage = "https://simplex.chat";
+    changelog = "https://github.com/simplex-chat/simplex-chat/releases";
+    license = lib.licenses.agpl3Only;
     mainProgram = "simplex-chat";
     maintainers = [ ];
     platforms = [ "x86_64-linux" ];
-    sourceProenance = with lib.sourceTypes; [ binaryNativeCode ];
+    sourceProvenance = with lib.sourceTypes; [ binaryNativeCode ];
   };
 })
