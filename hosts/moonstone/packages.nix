@@ -44,10 +44,7 @@
     terminal = "ghostty";
   };
 
-  programs.firefox = {
-    enable = true;
-    package = unstable.firefox;
-  };
+  programs.firefox.enable = true;
 
   programs.direnv.enable = true;
   programs.java.enable = true;
