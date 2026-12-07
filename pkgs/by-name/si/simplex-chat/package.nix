@@ -10,11 +10,11 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "simplex-chat";
-  version = "7.0.2";
+  version = "7.1.7";
 
   src = fetchurl {
     url = "https://github.com/simplex-chat/simplex-chat/releases/download/v${finalAttrs.version}/simplex-chat-ubuntu-24_04-x86_64";
-    hash = "sha256-iV+xTPqmYtHAlH8vhxFB/IloD+PnC/9kw2bL6eWapPA=";
+    hash = "sha256-gyZ80arQ6r32K0MdlqdzK6bxQEfmT07at61JYy9uyyc=";
   };
 
   nativeBuildInputs = [ autoPatchelfHook ];
