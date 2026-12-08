@@ -33,6 +33,7 @@ stdenv.mkDerivation (finalAttrs: {
   installPhase = ''
     runHook preInstall
     install -Dm0755 "$src" "$out/bin/simplex-chat"
+    runHook postInstall
   '';
 
   doInstallCheck = true;
@@ -43,12 +44,12 @@ stdenv.mkDerivation (finalAttrs: {
   '';
 
   meta = {
-    description = "";
+    description = "SimpleX Chat CLI";
     homepage = "https://simplex.chat";
-    changelog = "https://github.com/simplex-chat/simplex-chat/releases";
+    changelog = "https://github.com/simplex-chat/simplex-chat/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.agpl3Only;
     mainProgram = "simplex-chat";
-    maintainers = [ ];
+    maintainers = [ lib.maintainers.judaew ];
     platforms = [ "x86_64-linux" ];
     sourceProvenance = with lib.sourceTypes; [ binaryNativeCode ];
   };
