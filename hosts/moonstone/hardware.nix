@@ -53,6 +53,7 @@
     crypted = {
       device = "/dev/disk/by-uuid/2203d7eb-d33a-47b4-bb2b-8dc323445ee0";
       allowDiscards = true;
+      crypttabExtraOpts = [ "fido2-device=auto" ];
     };
   };
 
