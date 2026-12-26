@@ -1,5 +1,19 @@
 { pkgs, unstable, ... }:
 
+let
+  # TODO: add _nolat dictionary
+  # See https://github.com/brown-uk/dict_uk/issues/306
+  hunspellDicts = pkgs.hunspellDicts // {
+    uk_UA = pkgs.hunspellDicts.uk_UA.overrideAttrs (old: {
+      postPatch = (old.postPatch or "") + ''
+        sed -i '/^ICONV .* 0$/d' uk_UA.aff
+
+        iconv_count=$(grep -c '^ICONV ' uk_UA.aff)
+        sed -i "1s/^ICONV .*/ICONV $((iconv_count - 1))/" uk_UA.aff
+      '';
+    });
+  };
+in
 {
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
@@ -230,7 +244,7 @@
 
     # --- Desktop Environment ---
     # Nix compatibility
-    # appimage-run
+    appimage-run
     # steam-run
 
     # Theming & Menu
@@ -250,6 +264,10 @@
     pinentry-emacs
     pinentry-gnome3
 
+    # FIDO2
+    libfido2
+    fido2-manage
+
     # --- Communication ---
     telegram-desktop
     (pkgs.callPackage ../../pkgs/by-name/si/simplex-chat/package.nix { })
@@ -261,5 +279,7 @@
     # jmeter
     unstable.opencode
     unstable.opencode-desktop
+
+    (pkgs.callPackage ../../pkgs/by-name/or/orgpaper/package.nix { })
   ];
 }
