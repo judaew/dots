@@ -21,23 +21,17 @@ let
 in
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "orgpaper";
-  version = "0.4.1";
+  version = "0.10.0";
 
   src = fetchFromGitHub {
     owner = "orgpaper";
     repo = "orgpaper";
     tag = "v${finalAttrs.version}";
-    hash = lib.fakeHash;
+    hash = "sha256-6DbznHObsbrhosHsvNdqV1+Tm+35TXJGS/OLrIGeEl0=";
   };
 
-
-  cargoLock = {
-    lockFile = ./Cargo.lock;
-    outputHashes = {
-      "orgcst-0.4.0" = lib.fakeHash;
-      "orgpaper-core-0.3.1" = lib.fakeHash;
-    };
-  };
+  useFetchCargoVendor = true;
+  cargoHash = "sha256-pqT3fYh0WKpI+rK/rOULudOgP916TbA0qc0bilF/iG0=";
 
   nativeBuildInputs = [
     makeWrapper
@@ -62,6 +56,9 @@ rustPlatform.buildRustPackage (finalAttrs: {
     install -Dm644 assets/org.orgpaper.orgpaper.metainfo.xml \
       "$out/share/metainfo/org.orgpaper.orgpaper.metainfo.xml"
     install -Dm644 LICENSE "$out/share/licenses/orgpaper/LICENSE"
+    # Embedded subsetted Iosevka faces are OFL-1.1 (see the file).
+    install -Dm644 crates/orgpaper-app/assets/fonts/LICENSE-OFL.txt \
+      "$out/share/licenses/orgpaper/Iosevka-OFL.txt"
   ''
   + lib.optionalString stdenv.hostPlatform.isLinux ''
     wrapProgram "$out/bin/orgpaper" \
@@ -80,7 +77,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   passthru.updateScript = nix-update-script { };
 
   meta = {
-    description = "WYSIWYG editor for plain .org files with an integrated agenda";
+    description = "A WYSIWYG editor for plain .org files with an integrated agenda for tasks and events.";
     homepage = "https://github.com/orgpaper/orgpaper";
     license = lib.licenses.asl20;
     mainProgram = "orgpaper";
